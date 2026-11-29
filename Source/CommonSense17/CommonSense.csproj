@@ -22,11 +22,13 @@
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
     <DebugType>none</DebugType>
     <Optimize>False</Optimize>
+    <OutputPath>..\..\1.7\Assemblies\</OutputPath>
   </PropertyGroup>
 
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
     <DebugType>none</DebugType>
     <Optimize>True</Optimize>
+    <OutputPath>..\..\1.7\Assemblies\</OutputPath>
   </PropertyGroup>
 
   <ItemGroup>

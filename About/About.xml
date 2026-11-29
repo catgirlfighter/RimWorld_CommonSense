@@ -10,8 +10,9 @@
 		<li>1.4</li>
 		<li>1.5</li>
 		<li>1.6</li>
+		<li>1.7</li>
 	</supportedVersions>
-	<url>none</url>
+	<url>https://steamcommunity.com/workshop/filedetails/?id=1561769193</url>
 	<packageId>avilmask.CommonSense</packageId>
 	<loadAfter>
 		<li>UnlimitedHugs.HugsLib</li>
@@ -29,10 +30,10 @@
 		</li>
 	</modDependencies>
 	<description>Allows your colonists to do things smarter. Check mod settings for more information.
-- chinese simplified by chrisxlite, HawnHan, qqcswc;
-- chinese traditional by Lak4CYUT, kkosos;
-- german by Katinka1988;
-- french by qux;
-- spanish by Crusader;
-</description>
+	- chinese simplified by chrisxlite, HawnHan, qqcswc;
+	- chinese traditional by Lak4CYUT, kkosos;
+	- german by Katinka1988;
+	- french by qux;
+	- spanish by Crusader;
+	</description>
 </ModMetaData>
