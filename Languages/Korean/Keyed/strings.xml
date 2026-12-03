@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<!-- 설정 -->
+	<!-- EN: Need of Outdoors -->
+	<fulfill_outdoors_head>외출 욕구</fulfill_outdoors_head>
+	<!-- EN: Pawns are encouraged to fulfill their need of outdoors by seeking recreation outdoors -->
+	<fulfill_outdoors_label>외출이 필요하면 야외 오락을 우선 선택</fulfill_outdoors_label>
+	<!-- EN: NOTE: Don't place the same joy giving sources both indoors and outdoors, to avoid indecisiveness. -->
+	<fulfill_outdoors_note>같은 오락 시설을 실내와 야외에 모두 두면 정착민이 어느 쪽을 이용할지 결정하지 못할 수 있습니다.</fulfill_outdoors_note>
+	<!-- EN: Opportunistic jobs -->
+	<clean_head>다른 일과 함께 하는 작업</clean_head>
+	<!-- EN: Pawns are encouraged to clean the room before operating a station in it -->
+	<clean_before_working_label>작업대를 사용하기 전에 방 청소</clean_before_working_label>
+	<!-- EN: NOTE: Don't expect pawns who cannot clean to suddenly begin cleaning. -->
+	<clean_before_working_note>청소를 할 수 없는 정착민에게는 적용되지 않습니다.</clean_before_working_note>
+	<!-- EN: Calculate accurate path to the building for bill jobs -->
+	<bill_job_pathing_label>재료를 가져올 때 작업대까지의 실제 이동 경로 계산</bill_job_pathing_label>
+	<!-- EN: It'll help to avoid making unreasonable hooks around when your pawns need to bring resources first, but it may be costly on CPU -->
+	<bill_job_pathing_note>재료를 가지러 가면서 먼 길을 돌아가는 일을 줄입니다. 경로 계산으로 CPU 부하가 늘어날 수 있습니다.</bill_job_pathing_note>
+	<!-- EN: Pawns are encouraged to clean the room after tending to a patient -->
+	<clean_after_tending_label>환자를 치료한 뒤 방 청소</clean_after_tending_label>
+	<!-- EN: NOTE: Don't expect pawns who cannot clean to suddenly begin cleaning. -->
+	<clean_after_tending_note>청소를 할 수 없는 정착민에게는 적용되지 않습니다.</clean_after_tending_note>
+	<!-- EN: Meal stacking -->
+	<meal_stacking_head>식사 겹쳐 쌓기</meal_stacking_head>
+	<!-- EN: Pawns avoid mixing negative thoughts when stacking meals -->
+	<meal_stacking_label>먹었을 때 기분에 미치는 영향에 따라 식사를 따로 쌓기</meal_stacking_label>
+	<!-- EN: That way pawns will never mix disgusting meals with normal ones -->
+	<meal_stacking_note>먹으면 기분이 나빠지는 식사가 일반 식사와 섞이지 않습니다.</meal_stacking_note>
+	<!-- EN: Count odd meat (ex.: insect) as normal, allowing to stack it with normal meals -->
+	<dont_count_odd_label>곤충 고기처럼 특이한 고기가 든 식사도 일반 식사와 함께 쌓기</dont_count_odd_label>
+	<!-- EN: Insect meat isn't so bad... -->
+	<dont_count_odd_note>곤충 고기도 먹을 만하잖아요.</dont_count_odd_note>
+	<!-- EN: Meal generation -->
+	<gen_ingredients_head>식사 생성</gen_ingredients_head>
+	<!-- EN: Add random ingredients to randomly generated meals -->
+	<gen_ingredients_label>무작위로 생성된 식사에 임의의 재료 추가</gen_ingredients_label>
+	<!-- EN: Ex.: gifted by story teller, sold by a trader, looted from corpse. Only mood neutral components are used. With this option on, the game will never be the same -->
+	<gen_ingredients_note>이야기꾼이 선물한 식사, 상인이 파는 식사, 시체에서 발견한 식사 등에 적용됩니다. 기분에 영향을 주지 않는 재료만 쓰니, 매번 어떤 재료가 들었는지 살펴보세요.</gen_ingredients_note>
+	<!-- EN: Add former task to queue -->
+	<add_to_que_label>원래 하려던 작업을 대기열에 추가</add_to_que_label>
+	<!-- EN: That way pawns will not change their mind after performing an opportunistic task, but sometimes it can cause confusion if a job was already taken -->
+	<add_to_que_note>다른 일을 잠깐 처리한 뒤 원래 작업으로 돌아갑니다. 그사이 다른 정착민이 작업을 맡으면 일정이 꼬일 수 있습니다.</add_to_que_note>
+	<!-- EN: Pawns are encouraged to haul ingredients for a bill to a stockpile -->
+	<hauling_over_bills_label>작업 재료를 가지러 갈 때 저장 구역으로 함께 운반</hauling_over_bills_label>
+	<!-- EN: When working on a bill, pawns will prefer hauling ingredients to a stockpile, instead of taking a small fraction, required for a recipe -->
+	<hauling_over_bills_note>제작에 필요한 만큼만 떼어 가는 대신, 재료 더미를 저장 구역으로 옮기는 일을 우선합니다.</hauling_over_bills_note>
+	<!-- EN: Fulfillment of needs -->
+	<fulfill_needs_head>욕구 충족</fulfill_needs_head>
+	<!-- EN: Pawns are encouraged to take account of potential mood in drug policies -->
+	<drugs_use_potential_mood_label>약물 정책에 현재 기분과 예상 기분을 함께 반영</drugs_use_potential_mood_label>
+	<!-- EN: Pawns will not use drugs if "potential" mood is above a limit, preventing overuse of drugs to achieve a set mood level. -->
+	<drugs_use_potential_mood_note>예상 기분이 정책의 기준치 이상이면 약물을 복용하지 않습니다. 기분이 오르기를 기다리는 동안 약물을 과용하는 일을 막습니다.</drugs_use_potential_mood_note>
+	<!-- EN: Miscellaneous -->
+	<miscellaneous_head>기타</miscellaneous_head>
+	<!-- EN: Recipes display complete list of ingredients -->
+	<extended_recipe_label>제작법에 전체 재료 목록 표시</extended_recipe_label>
+	<!-- EN: Instead of just vague "ingredients" -->
+	<extended_recipe_note>‘재료’라고만 표시하던 곳에 어떤 재료를 쓸 수 있는지 보여 줍니다.</extended_recipe_note>
+	<!-- EN: Advanced behaviors -->
+	<advanced_head>고급 행동 설정</advanced_head>
+	<!-- EN: Pawns will clean rooms in between hauling ingredients and crafting -->
+	<advanced_inbetween_cleaning_label>재료 운반을 마치고 제작을 시작하기 전에 방 청소</advanced_inbetween_cleaning_label>
+	<!-- EN: Basic behavior would let them clean only before hauling -->
+	<advanced_inbetween_cleaning_note>기본 설정에서는 재료를 운반하기 전에만 청소합니다.</advanced_inbetween_cleaning_note>
+	<!-- EN: Pawns are encouraged to pick up all ingredients before hauling them to the crafting place -->
+	<advanced_haul_all_ings_label>필요한 재료를 모아서 작업대로 운반</advanced_haul_all_ings_label>
+	<!-- EN: Pawns will take all necessary ingredients to their hauling inventory before delivering them to the crafting place -->
+	<advanced_haul_all_ings_note>제작에 필요한 재료를 소지품에 모은 다음 작업대로 가져갑니다.</advanced_haul_all_ings_note>
+	<!-- EN: Pawns are encouraged to use ingredients and materials that are closer to spoiling. -->
+	<prefer_spoiling_ingredients_label>상하기까지 남은 시간이 짧은 재료부터 사용</prefer_spoiling_ingredients_label>
+	<!-- EN: WARNING: A large amount of items to choose from may cause lag when this option is enabled. -->
+	<prefer_spoiling_ingredients_note>주의! 비교할 물품이 많으면 게임이 느려질 수 있습니다.</prefer_spoiling_ingredients_note>
+	<!-- EN: Unload -->
+	<UnloadThing>짐 내리기</UnloadThing>
+	<!-- EN: Cancel unload -->
+	<UnloadThingCancel>짐 내리기 취소</UnloadThingCancel>
+	<!-- EN: Enable a button in colonist's inventory to mark items for hauling to stockpile -->
+	<manual_unload_label>소지품에 저장 구역으로 옮길 물품을 지정하는 버튼 표시</manual_unload_label>
+	<!-- EN: If there are no stockpiles to haul to, the colonist will drop the item near him -->
+	<manual_unload_note>옮길 수 있는 저장 구역이 없으면 정착민이 물품을 발치에 내려놓습니다.</manual_unload_note>
+	<!-- EN: Pawns will put items back in their inventory when interrupted -->
+	<put_back_to_inv_label>행동이 중단되면 손에 든 소지품을 다시 넣기</put_back_to_inv_label>
+	<!-- EN: When pawns are holding an inventory item in their hands, they'll put them back if action was interrupted -->
+	<put_back_to_inv_note>소지품에서 꺼낸 물건을 들고 있다가 행동이 중단되면 그 물건을 소지품에 다시 넣습니다.</put_back_to_inv_note>
+	<!-- EN: Pawns will stop taking more sweets than they can eat -->
+	<pick_proper_amount_label>단 음식은 한 번에 먹을 만큼만 가져가기</pick_proper_amount_label>
+	<!-- EN: No more chocolate lying around -->
+	<pick_proper_amount_note>먹고 남은 초콜릿이 여기저기 굴러다니지 않습니다.</pick_proper_amount_note>
+	<!-- EN: Category -->
+	<Category>분류</Category>
+	<!-- EN: Pawns are encouraged to fulfill secondary needs during joy assignment, or if woken early -->
+	<fun_police_label>오락 시간이거나 일찍 잠에서 깨면 다른 욕구도 돌보기</fun_police_label>
+	<!-- EN: Pawns will try to top off their joy need only after it goes below 80%, they'll prefer to pick up a spare meal to their inventory, and fulfill all their hygiene needs (if dubs mod is present) -->
+	<fun_police_note>재미가 80% 아래로 떨어져야 다시 오락을 찾습니다. 여분의 식사를 챙기는 일을 우선하며, Dubs Bad Hygiene 모드가 있으면 위생 욕구도 충족합니다.</fun_police_note>
+	<!-- EN: Tweakable numbers (0 = Unlimited) -->
+	<numbers_head>수치 설정 (0은 무제한)</numbers_head>
+	<!-- EN: Filth limit for pre-task cleaning -->
+	<op_clean_number_label>작업 전 치울 오물의 최대 개수</op_clean_number_label>
+	<!-- EN: Filth limit for pre-bill cleaning -->
+	<adv_clean_number_label>제작 전 치울 오물의 최대 개수</adv_clean_number_label>
+	<!-- EN: Filth limit for post-tending cleaning -->
+	<doc_clean_number_label>치료 후 치울 오물의 최대 개수</doc_clean_number_label>
+	<!-- EN: Pawns are discouraged from clearing snow (and sand) from areas when it's snowing or raining (or a sandstorm) -->
+	<skip_snow_clean_label>눈이나 비가 오거나 모래폭풍이 불 때 눈과 모래 치우기 미루기</skip_snow_clean_label>
+	<!-- EN: When raining just in case if it's a tricky weather -->
+	<skip_snow_clean_note>날씨가 갑자기 바뀔 수 있어 비가 올 때도 치우지 않습니다.</skip_snow_clean_note>
+	<!-- EN: Pawns are encouraged to eat meals that are closer to spoiling -->
+	<prefer_spoiling_meals_label>상하기까지 남은 시간이 짧은 식사부터 먹기</prefer_spoiling_meals_label>
+	<!-- EN: WARNING: A large amount of items to choose from may cause lag when this option is enabled. -->
+	<prefer_spoiling_meals_note>주의! 비교할 물품이 많으면 게임이 느려질 수 있습니다.</prefer_spoiling_meals_note>
+	<!-- EN: Allow and encourage pawns to feed animals with hay. -->
+	<allow_feeding_with_plants_label>동물에게 건초를 먹일 수 있게 하고 건초를 우선 사용</allow_feeding_with_plants_label>
+	<!-- EN:  Animals will also be encouraged to prefer non-human food. -->
+	<allow_feeding_with_plants_note>동물도 먹이를 고를 때 사람이 먹는 음식은 뒤로 미룹니다.</allow_feeding_with_plants_note>
+	<!-- EN: Pawns are encouraged to give allowed social drugs or joy-giving food to sick pawns -->
+	<give_sick_joy_drugs_label>환자에게 허용된 기호용 약물이나 재미를 주는 음식 제공</give_sick_joy_drugs_label>
+	<!-- EN: Why talk if you can give them a chocolate bar? -->
+	<give_sick_joy_drugs_note>초콜릿 하나면 긴 말이 필요할까요?</give_sick_joy_drugs_note>
+	<!-- EN: Change how pawns use drugs when relaxing socially to prevent them from "wasting joy" -->
+	<social_relax_economy_label>대화하며 쉴 때 약물을 제때 복용해 오락 효과 살리기</social_relax_economy_label>
+	<!-- EN: Normally pawns sit down for a hour or two before actually consuming the drug, wasting the effect -->
+	<social_relax_economy_note>기본 동작에서는 한두 시간 앉아 있다가 약물을 복용하므로 오락 효과를 충분히 누리지 못합니다.</social_relax_economy_note>
+	<!-- EN: Pawns are encouraged to clean before eating at a table or relaxing socially -->
+	<advanced_cleaning_ingest_label>식탁에서 식사하거나 대화하며 쉬기 전에 주변 청소</advanced_cleaning_ingest_label>
+	<!-- EN: Pawns will clean around the table where they're planning to sit -->
+	<advanced_cleaning_ingest_note>정착민이 앉으려는 식탁 주변을 청소합니다.</advanced_cleaning_ingest_note>
+	<!-- EN: Pawn's mood slowly moves towards 50% while they're asleep if possible -->
+	<mood_regen_label>수면 중에는 가능하면 기분이 서서히 50%에 가까워지도록 조정</mood_regen_label>
+	<!-- EN: Just let pawns "sleep on it" and they should be fine -->
+	<mood_regen_note>한숨 푹 자고 나면 마음도 조금 가라앉습니다.</mood_regen_note>
+	<!-- EN: Pawns are encouraged to avoid bad weather when wandering aimlessly -->
+	<safe_wander_label>목적 없이 돌아다닐 때는 궂은 날씨 피하기</safe_wander_label>
+	<!-- EN: Just stop walking out into the toxic fallout, you idiots -->
+	<safe_wander_note>독성 낙진이 내리는 날까지 굳이 산책을 나갈 필요는 없잖아요.</safe_wander_note>
+	<!-- EN: Pathing -->
+	<pathing_head>이동 경로</pathing_head>
+	<!-- EN: Any friendly pawns are encouraged to avoid wandering into bedrooms, prison cells and prison barracks -->
+	<polite_wander_label>우호적인 인물이 배회할 때 침실, 수감실, 단체 수감실 피하기</polite_wander_label>
+	<!-- EN: This is just indecent or even dangerous, isn't it? -->
+	<polite_wander_note>아무 방에나 들어가는 건 실례죠. 위험할 수도 있고요.</polite_wander_note>
+	<!-- EN: Allow to take any drugs from inventory -->
+	<ingest_any_drugs_label>모든 약물을 소지품에서 바로 복용</ingest_any_drugs_label>
+	<!-- EN: If it's ingestible, it should be possible to eat it without dropping on the ground -->
+	<ingest_any_drugs_note>먹을 수 있는 물건이라면 굳이 땅에 내려놓을 필요가 없습니다.</ingest_any_drugs_note>
+	<!-- EN: Clean around this bench -->
+	<DoCleanCompToggleLabel>작업대 주변 청소</DoCleanCompToggleLabel>
+	<!-- EN: Pawns will clean around this bench -->
+	<DoCleanCompToggleDescActive>정착민이 이 작업대 주변을 청소합니다.</DoCleanCompToggleDescActive>
+	<!-- EN: Pawns will NOT clean around this bench -->
+	<DoCleanCompToggleDescInactive>정착민이 이 작업대 주변을 청소하지 않습니다.</DoCleanCompToggleDescInactive>
+	<!-- EN: Show a toggle to be able switch which benches need cleaning -->
+	<advanced_inbetween_cleaning_gizmo_label>작업대마다 주변 청소를 켜고 끄는 버튼 표시</advanced_inbetween_cleaning_gizmo_label>
+	<!-- EN: It will be possible to disable cleaning around some benches -->
+	<advanced_inbetween_cleaning_gizmo_note>특정 작업대만 골라 주변 청소를 끌 수 있습니다.</advanced_inbetween_cleaning_gizmo_note>
+	<!-- EN: Pawns will meditate only as much as they need -->
+	<meditation_economy_label>필요한 만큼만 명상</meditation_economy_label>
+	<!-- EN: Unless under meditation assignment, pawns will stop meditating if their psyfocus is full and they don't see meditation as a good source of joy (i. e. full or bored of it) -->
+	<meditation_economy_note>초집중을 더 채울 필요가 없으면 재미를 위해서만 명상합니다. 재미가 가득 차거나 명상이 지겨워지면 그만둡니다. 시간표에 지정한 명상 시간에는 계속 명상합니다.</meditation_economy_note>
+	<!-- EN: - - pawns will not exceed inventory capacity -->
+	<advanced_respect_capacity_label>-- 재료는 운반 가능 중량까지만 줍기</advanced_respect_capacity_label>
+	<!-- EN: For immersion reasons or whatever -->
+	<advanced_respect_capacity_note>아무리 힘이 세도 들 수 있는 무게에는 한계가 있으니까요.</advanced_respect_capacity_note>
+	<!-- EN: Optimal Patching -->
+	<optimal_patching_label>패치 최적화</optimal_patching_label>
+	<!-- EN: When this option is off, all options activate immediately after toggling them, at the cost of always being in the code, possibly affecting performance even if they're toggled off. When option is on, options will require you to restart the game when changed, but patches needed for these options won't happen, removing extra performance impact when game launches with these options toggled off -->
+	<optimal_patching_note>이 옵션을 끄면 설정 변경이 즉시 적용됩니다. 다만 꺼 둔 기능의 패치도 실행 경로에 남아 성능에 영향을 줄 수 있습니다. 이 옵션을 켜면 게임을 시작할 때 활성화된 기능의 패치만 적용해 부하를 줄입니다. 이후 설정을 변경하면 게임을 재시작해야 합니다.</optimal_patching_note>
+	<!-- EN: ATTENTION: Optimal patching doesn't properly apply without restarting the game! -->
+	<optimal_patching_attention_label>주의! 패치 최적화 설정을 적용하려면 게임을 재시작하세요.</optimal_patching_attention_label>
+</LanguageData>
