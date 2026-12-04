@@ -1,9 +1,8 @@
-﻿using System.Collections.Generic;
-using HarmonyLib;
+﻿using HarmonyLib;
 using RimWorld;
-using Verse;
 using Verse.AI;
-namespace CommonSense
+
+namespace CommonSense.Patches
 {
     //[HarmonyPatch(typeof(JobDriver_Meditate), "<MakeNewToils>b__15_3")]
     [HarmonyPatch(typeof(JobDriver_Meditate), "MeditationTick")]

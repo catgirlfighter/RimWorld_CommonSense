@@ -1,10 +1,9 @@
-﻿using System;
-using HarmonyLib;
+﻿using HarmonyLib;
 using Verse;
 using System.Reflection;
 
 
-namespace CommonSense
+namespace CommonSense.Patches
 {
     [StaticConstructorOnStartup]
     public static class Sidearms_Utility

@@ -1,13 +1,11 @@
-﻿using System;
-using HarmonyLib;
+﻿using HarmonyLib;
 using Verse;
 using Verse.Sound;
 using RimWorld;
 using System.Reflection;
-using System.Collections.Generic;
 using UnityEngine;
 
-namespace CommonSense
+namespace CommonSense.Patches
 {
 
     static class RPGStyleInventory_PopupMenu_CommonSensePatch

@@ -1,16 +1,13 @@
-﻿using System.Collections.Generic;
-using HarmonyLib;
+﻿using HarmonyLib;
 using RimWorld;
 using Verse;
 using Verse.AI;
 using System.Reflection;
 using UnityEngine;
-using System.Linq;
-using System;
 using System.Reflection.Emit;
 
 
-namespace CommonSense
+namespace CommonSense.Patches
 {
     [HarmonyPatch(typeof(RCellFinder), "CanWanderToCell")]
     static class RCellFinder_CanWanderToCell_CommonSensePatch

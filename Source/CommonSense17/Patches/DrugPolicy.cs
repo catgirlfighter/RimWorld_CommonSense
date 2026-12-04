@@ -1,14 +1,8 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Reflection.Emit;
-using System.Linq;
-using System.Text;
-using UnityEngine;
-using HarmonyLib;
+﻿using HarmonyLib;
 using RimWorld;
 using Verse;
 
-namespace CommonSense
+namespace CommonSense.Patches
 {
     [HarmonyPatch(typeof(Pawn_DrugPolicyTracker), "AllowedToTakeScheduledNow", [typeof(ThingDef)])]
     static class Pawn_DrugPolicyTracker_AllowedToTakeScheduledNow_CommonSensePatch

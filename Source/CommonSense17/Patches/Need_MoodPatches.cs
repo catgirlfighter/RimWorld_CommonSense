@@ -1,15 +1,10 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Reflection;
-using System.Reflection.Emit;
+﻿using System.Reflection;
 using HarmonyLib;
 using RimWorld;
 using Verse;
-using Verse.AI;
 using UnityEngine;
-using RimWorld.Planet;
 
-namespace CommonSense
+namespace CommonSense.Patches
 {
     [HarmonyPatch(typeof(Need_Mood), "NeedInterval")]
 

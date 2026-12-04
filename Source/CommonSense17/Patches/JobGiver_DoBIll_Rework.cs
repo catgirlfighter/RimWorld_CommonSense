@@ -1,18 +1,12 @@
-﻿using System.Collections.Generic;
-using HarmonyLib;
+﻿using HarmonyLib;
 using RimWorld;
 using Verse;
 using Verse.AI;
-using System.Linq;
 using System.Reflection;
-using System.Reflection.Emit;
-using System;
 using UnityEngine;
-using System.Threading;
-using Unity.Jobs;
 
 
-namespace CommonSense
+namespace CommonSense.Patches
 {
     //protected override IEnumerable<Toil> JobDriver_DoBill.MakeNewToils()
     [HarmonyPatch(typeof(JobDriver_DoBill), "MakeNewToils")]

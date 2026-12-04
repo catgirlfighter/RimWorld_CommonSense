@@ -1,14 +1,9 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Reflection;
-using System.Reflection.Emit;
+﻿using System.Reflection.Emit;
 using HarmonyLib;
 using RimWorld;
 using Verse;
-using Verse.AI;
-using UnityEngine;
 
-namespace CommonSense
+namespace CommonSense.Patches
 {
     public class CompJoyToppedOff : ThingComp
     {

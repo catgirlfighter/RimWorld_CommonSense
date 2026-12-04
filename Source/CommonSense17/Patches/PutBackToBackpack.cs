@@ -1,13 +1,10 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Reflection;
+﻿using System.Reflection;
 using System.Reflection.Emit;
 using HarmonyLib;
-using RimWorld;
 using Verse;
 using Verse.AI;
 
-namespace CommonSense
+namespace CommonSense.Patches
 {   
     public class PCT(Pawn newPawn) : Pawn_CarryTracker(newPawn)
     {

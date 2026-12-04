@@ -4,7 +4,7 @@ using Verse;
 using Verse.AI;
 using System.Reflection;
 
-namespace CommonSense
+namespace CommonSense.Patches
 {
     [HarmonyPatch(typeof(JobDriver_Ingest), "PrepareToIngestToils_ToolUser")]
     static class JobDriver_PrepareToIngestToils_ToolUser_CommonSensePatch

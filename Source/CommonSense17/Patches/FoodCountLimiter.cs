@@ -1,13 +1,10 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using HarmonyLib;
+﻿using HarmonyLib;
 using RimWorld;
 using Verse;
 using Verse.AI;
 using UnityEngine;
 
-namespace CommonSense
+namespace CommonSense.Patches
 {
     [HarmonyPatch(typeof(JoyGiver_Ingest), "CreateIngestJob")]
     static class JoyGiver_Ingest_CreateIngestJob_CommonSensePatch

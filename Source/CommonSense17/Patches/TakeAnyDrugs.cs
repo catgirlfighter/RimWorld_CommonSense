@@ -1,11 +1,8 @@
-﻿using System.Collections.Generic;
-using HarmonyLib;
+﻿using HarmonyLib;
 using RimWorld;
 using Verse;
-using Verse.AI;
-using UnityEngine;
 
-namespace CommonSense
+namespace CommonSense.Patches
 {
     [HarmonyPatch(typeof(FoodUtility), "WillIngestFromInventoryNow")]
     static class FoodUtility_WillIngestFromInventoryNow_CommonSensePatch

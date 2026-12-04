@@ -1,13 +1,8 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using HarmonyLib;
+﻿using HarmonyLib;
 using RimWorld;
 using Verse;
-using Verse.AI;
 
-namespace CommonSense
+namespace CommonSense.Patches
 {
     public static class WorkGiver_ClearSnow_Patch
     {

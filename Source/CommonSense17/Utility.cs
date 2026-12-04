@@ -7,6 +7,7 @@ using Verse;
 using Verse.AI;
 using Verse.Sound;
 using UnityEngine;
+using CommonSense.Patches;
 
 namespace CommonSense
 {

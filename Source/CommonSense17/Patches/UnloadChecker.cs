@@ -1,14 +1,10 @@
-﻿using System;
-using System.Linq;
-using System.Collections.Generic;
-using HarmonyLib;
+﻿using HarmonyLib;
 using RimWorld;
 using Verse;
 using Verse.AI;
-using UnityEngine;
 using System.Reflection;
 
-namespace CommonSense
+namespace CommonSense.Patches
 {
     public class CompUnloadChecker : ThingComp
     {

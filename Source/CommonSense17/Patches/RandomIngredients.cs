@@ -1,13 +1,10 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using HarmonyLib;
+﻿using HarmonyLib;
 using Verse;
 using RimWorld;
 using System.Reflection;
 using System.Reflection.Emit;
 
-namespace CommonSense
+namespace CommonSense.Patches
 {
 
     //public static Thing MakeThing(ThingDef def, ThingDef stuff = null)

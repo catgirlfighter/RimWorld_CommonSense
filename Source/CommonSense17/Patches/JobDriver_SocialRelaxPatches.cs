@@ -1,11 +1,10 @@
-﻿using System.Collections.Generic;
-using HarmonyLib;
+﻿using HarmonyLib;
 using RimWorld;
 using Verse;
 using Verse.AI;
 using UnityEngine;
-using Unity.Jobs;
-namespace CommonSense
+
+namespace CommonSense.Patches
 {
     [HarmonyPatch(typeof(JobDriver_SocialRelax), "MakeNewToils")]
     public static class JobDriver_SocialRelax_MakeNewToils_CommonSensePatch

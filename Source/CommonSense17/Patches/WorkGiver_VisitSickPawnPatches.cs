@@ -1,12 +1,10 @@
-﻿using System.Collections.Generic;
-using HarmonyLib;
+﻿using HarmonyLib;
 using RimWorld;
 using Verse;
 using Verse.AI;
 using UnityEngine;
-using System;
 
-namespace CommonSense
+namespace CommonSense.Patches
 {
     public class JoyGiver_TakeDrug_Patient : JoyGiver_Ingest
     {

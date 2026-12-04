@@ -1,15 +1,11 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Reflection;
+﻿using System.Reflection;
 using System.Reflection.Emit;
-using System.Security.Cryptography;
 using HarmonyLib;
 using RimWorld;
-using UnityEngine;
 using Verse;
 using Verse.AI;
 
-namespace CommonSense
+namespace CommonSense.Patches
 {
     //optimazing the path to pick up items
     [HarmonyPatch(typeof(WorkGiver_DoBill), "TryFindBestBillIngredients")]
