@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<!-- 영양죽 재료 생성에 쓰이는 내부 조리법 -->
+	<!-- EN: dummy_label -->
+	<avCSDummyRecipeForNutrientPaste.label>영양죽 재료 생성</avCSDummyRecipeForNutrientPaste.label>
+	<!-- EN: dummy_desc -->
+	<avCSDummyRecipeForNutrientPaste.description>영양죽의 재료를 생성하는 내부 조리법입니다.</avCSDummyRecipeForNutrientPaste.description>
+	<!-- EN: dummy_jobString -->
+	<avCSDummyRecipeForNutrientPaste.jobString>영양죽 재료 생성 중</avCSDummyRecipeForNutrientPaste.jobString>
+</LanguageData>

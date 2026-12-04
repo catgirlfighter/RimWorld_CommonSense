@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<!-- EN: unloading inventory. -->
+	<UnloadMarkedItems.reportString>소지품 비우는 중</UnloadMarkedItems.reportString>
+	<!-- EN: relaxing socially. -->
+	<SocialRelaxCommonSense.reportString>대화하며 휴식 중</SocialRelaxCommonSense.reportString>
+</LanguageData>
