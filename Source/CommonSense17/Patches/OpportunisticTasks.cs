@@ -21,9 +21,9 @@ namespace CommonSense
 
             IEnumerable<Filth> l = Utility.SelectAllFilth(pawn, target, Limit);
 
-            Job job = new Job(JobDefOf.Clean);
+            Job job = new(JobDefOf.Clean);
 
-            if (l.Count() == 0)
+            if (l.Any())
                 return null;
 
             Utility.AddFilthToQueue(job, TargetIndex.A, l, pawn);
@@ -123,8 +123,7 @@ namespace CommonSense
                     {
                         //compatibility with "pick up and houl"
                         haulGeneral = DefDatabase<WorkGiverDef>.GetNamedSilentFail("HaulToInventory");
-                        if (haulGeneral == null)
-                            haulGeneral = DefDatabase<WorkGiverDef>.GetNamed("HaulGeneral");
+                        haulGeneral ??= DefDatabase<WorkGiverDef>.GetNamed("HaulGeneral");
                     }
 
                     foreach (var cap in haulGeneral.requiredCapacities)
@@ -169,8 +168,7 @@ namespace CommonSense
                     if (Settings.fun_police && __instance._pawn.needs?.joy != null && __instance._pawn.needs.joy.CurLevel < 0.8f)
                     {
                         CompJoyToppedOff c = __instance._pawn.TryGetComp<CompJoyToppedOff>();
-                        if (c != null)
-                            c.JoyToppedOff = false;
+                        c?.JoyToppedOff = false;
                     }
 
                     if (!Settings.clean_before_work && !Settings.hauling_over_bills)
@@ -242,8 +240,7 @@ namespace CommonSense
                 if (Settings.fun_police && __instance._pawn.needs.joy != null && __instance._pawn.needs.joy.CurLevel > 0.95f)
                 {
                     CompJoyToppedOff c = __instance._pawn.TryGetComp<CompJoyToppedOff>();
-                    if (c != null)
-                        c.JoyToppedOff = true;
+                    c?.JoyToppedOff = true;
                 }
 
                 Job job = null;
@@ -258,7 +255,7 @@ namespace CommonSense
                 {
                     ThinkTreeDef thinkTree = null;
                     MethodInfo mi = AccessTools.Method(typeof(Pawn_JobTracker), "DetermineNextJob");
-                    ThinkResult thinkResult = (ThinkResult)mi.Invoke(__instance, new object[] { thinkTree, false });
+                    ThinkResult thinkResult = (ThinkResult)mi.Invoke(__instance, [thinkTree, false]);
                     if (ProperJob(thinkResult.Job, __instance._pawn, JobDefOf.TendPatient))
                     {
                         Pawn pawn = (Pawn)thinkResult.Job.targetA.Thing;

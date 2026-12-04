@@ -59,7 +59,7 @@ namespace CommonSense
                 return IntVec3.Invalid;
             }
 
-            return RCellFinder.RandomWanderDestFor(pawn, root, 7, ((Pawn p, IntVec3 v1, IntVec3 v2) => v1.Roofed(p.Map)), PawnUtility.ResolveMaxDanger(pawn, Danger.Deadly));
+            return RCellFinder.RandomWanderDestFor(pawn, root, 7, ((p, v1, v2) => v1.Roofed(p.Map)), PawnUtility.ResolveMaxDanger(pawn, Danger.Deadly));
         }
 
         internal static bool Prefix(Pawn pawn, ref Job __result)
@@ -175,7 +175,7 @@ namespace CommonSense
         private static Toil GoToCellSafe(TargetIndex ind, PathEndMode peMode, TargetIndex paramind)
         {
             if (!Settings.safe_wander) return Toils_Goto.GotoCell(ind, peMode);
-            Toil toil = new Toil();
+            Toil toil = new();
             toil.initAction = delegate ()
             {
                 Pawn actor = toil.actor;
@@ -259,7 +259,7 @@ namespace CommonSense
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instrs)
         {
-            MethodInfo LGotoCell = AccessTools.Method(typeof(Toils_Goto), nameof(Toils_Goto.GotoCell), new Type[] { typeof(TargetIndex), typeof(PathEndMode) });
+            MethodInfo LGotoCell = AccessTools.Method(typeof(Toils_Goto), nameof(Toils_Goto.GotoCell), [typeof(TargetIndex), typeof(PathEndMode)]);
             MethodInfo LGotoCellSafe = AccessTools.Method(typeof(JobDriver_Goto_MoveNext_CommonSensePatch), nameof(JobDriver_Goto_MoveNext_CommonSensePatch.GoToCellSafe));
             bool b = false;
             foreach (var i in (instrs))

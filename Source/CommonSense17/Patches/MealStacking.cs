@@ -8,7 +8,7 @@ using Verse;
 
 namespace CommonSense
 {
-    [HarmonyPatch(typeof(Thing), "CanStackWith", new Type[] { typeof(Thing) })]
+    [HarmonyPatch(typeof(Thing), "CanStackWith", [typeof(Thing)])]
     static class CompIngredients_CanStackWith_CommonSensePatch
     {
         internal static bool Prepare()

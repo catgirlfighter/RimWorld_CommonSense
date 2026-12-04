@@ -24,7 +24,7 @@ namespace CommonSense
         public static readonly Texture2D texMoteClean = ContentFinder<Texture2D>.Get("Things/Mote/Clean");
 
         private static WorkGiverDef cleanFilth = null;
-        private static WorkGiverDef CleanFilth { get { return cleanFilth ?? (cleanFilth = DefDatabase<WorkGiverDef>.GetNamed("CleanFilth")); } }
+        private static WorkGiverDef CleanFilth { get { return cleanFilth ??= DefDatabase<WorkGiverDef>.GetNamed("CleanFilth"); } }
         public const byte largeRoomSize = 160;
 
         private static WorkTypeDef cleaningDef = null;
@@ -32,10 +32,7 @@ namespace CommonSense
         {
             get
             {
-                if (cleaningDef == null)
-                {
-                    cleaningDef = DefDatabase<WorkTypeDef>.GetNamed("Cleaning");
-                }
+                cleaningDef ??= DefDatabase<WorkTypeDef>.GetNamed("Cleaning");
                 return cleaningDef;
             }
         }
@@ -64,21 +61,21 @@ namespace CommonSense
                 room = target.Thing.GetRoom();
 
             if (room == null)
-                return new List<Filth>();
+                return [];
 
             PathGrid pathGrid = pawn.Map.pathing.For(pawn).pathGrid;
             if (pathGrid == null)
-                return new List<Filth>();
+                return [];
 
             var cleanFilth = CleanFilth;
 
             if (cleanFilth.Worker == null)
-                return new List<Filth>();
+                return [];
 
             IEnumerable<Filth> enumerable = null;
             if (room.IsHuge || room.CellCount > largeRoomSize)
             {
-                enumerable = new List<Filth>();
+                enumerable = [];
                 for (int i = 0; i < 200; i++)
                 {
                     IntVec3 intVec = target.Cell + GenRadial.RadialPattern[i];
@@ -134,7 +131,7 @@ namespace CommonSense
                 {
                     n = q[0].Cell.DistanceToSquared(Starter.Position);
 
-                    for (int i = 1; i < q.Count(); i++)
+                    for (int i = 1; i < q.Count; i++)
                     {
                         x = q[i].Cell.DistanceToSquared(Starter.Position);
                         if (Math.Abs(x) < Math.Abs(n))
@@ -152,11 +149,11 @@ namespace CommonSense
                     }
                 }
 
-                for (int i = 0; i < q.Count() - 1; i++)
+                for (int i = 0; i < q.Count - 1; i++)
                 {
                     n = q[i].Cell.DistanceToSquared(q[i + 1].Cell);
                     idx = i + 1;
-                    for (int c = i + 2; c < q.Count(); c++)
+                    for (int c = i + 2; c < q.Count; c++)
                     {
                         x = q[i].Cell.DistanceToSquared(q[c].Cell);
                         if (Math.Abs(x) < Math.Abs(n))
@@ -186,7 +183,7 @@ namespace CommonSense
                 {
                     var n = q[0].Thing.Position.DistanceToSquared(Starter.Position);
                     int idx = 0;
-                    for (int i = 1; i < q.Count(); i++)
+                    for (int i = 1; i < q.Count; i++)
                     {
                         var x = q[i].Thing.Position.DistanceToSquared(Starter.Position);
                         if (Math.Abs(x) < Math.Abs(n))
@@ -203,12 +200,12 @@ namespace CommonSense
                     }
                 }
 
-                for (int i = 0; i < q.Count() - 1; i++)
+                for (int i = 0; i < q.Count - 1; i++)
                 {
 
                     var n = q[i].Thing.Position.DistanceToSquared(q[i + 1].Thing.Position);
                     var idx = i + 1;
-                    for (int c = i + 2; c < q.Count(); c++)
+                    for (int c = i + 2; c < q.Count; c++)
                     {
 
                         var x = q[i].Thing.Position.DistanceToSquared(q[c].Thing.Position);
@@ -280,16 +277,16 @@ namespace CommonSense
 
             Pawn SelPawn = (Pawn)ITab_Pawn_Gear_Utility.LSelPawnForGear.GetValue(tab);
             bool CanControl = (bool)ITab_Pawn_Gear_Utility.LCanControl.GetValue(tab);
-            Color hColor = new Color(1f, 0.8f, 0.8f, 1f);
+            Color hColor = new(1f, 0.8f, 0.8f, 1f);
 
-            Rect rect = new Rect(0f, y, width, 28f);
+            Rect rect = new(0f, y, width, 28f);
             if ((thing is ThingWithComps)
                 && CanControl
                 && (inventory || SelPawn.IsColonistPlayerControlled || SelPawn.Spawned && !SelPawn.Map.IsPlayerHome)
                 && !IsBiocodedOrLinked(SelPawn, thing, inventory)
                 && !IsLocked(SelPawn, thing))
             {
-                Rect rect2 = new Rect(rect.width - 24f, y, 24f, 24f);
+                Rect rect2 = new(rect.width - 24f, y, 24f, 24f);
                 CompUnloadChecker c = CompUnloadChecker.GetChecker(thing, false, true);
                 if (c.ShouldUnload)
                 {
@@ -305,7 +302,7 @@ namespace CommonSense
                             && thing.stackCount * thing.GetStatValue(StatDefOf.Mass, true) > 0
                             && !thing.def.destroyOnDrop)
                         {
-                            ITab_Pawn_Gear_Utility.LInterfaceDrop.Invoke(tab, new object[] { thing });
+                            ITab_Pawn_Gear_Utility.LInterfaceDrop.Invoke(tab, [thing]);
                         }
                     }
                     GUI.color = cl;

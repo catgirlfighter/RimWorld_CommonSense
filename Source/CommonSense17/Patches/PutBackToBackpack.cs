@@ -9,10 +9,8 @@ using Verse.AI;
 
 namespace CommonSense
 {   
-    public class PCT: Pawn_CarryTracker
-    {        
-        
-        public PCT(Pawn newPawn) : base(newPawn) { }
+    public class PCT(Pawn newPawn) : Pawn_CarryTracker(newPawn)
+    {
         public bool SneakyMoveToInventory(IntVec3 dropLoc, ThingPlaceMode mode, out Thing resultingThing, Action<Thing, int> placedAction = null)
         {
 
@@ -67,7 +65,7 @@ namespace CommonSense
                     }
                 }
                 if(m == null)
-                    throw new Exception("Couldn't find TryDropCarriedThing");
+                    throw new("Couldn't find TryDropCarriedThing");
 
                 foreach (var i in instructions)
                     if (i.opcode == OpCodes.Callvirt && (MethodInfo)i.operand == m)

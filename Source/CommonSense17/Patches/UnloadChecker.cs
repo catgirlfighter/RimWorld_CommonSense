@@ -33,7 +33,7 @@ namespace CommonSense
         public static CompUnloadChecker GetChecker(Thing thing, bool InitShouldUnload = false, bool InitWasInInventory = false)
         {
 
-            if (!(thing is ThingWithComps) && !thing.GetType().IsSubclassOf(typeof(ThingWithComps)))
+            if (thing is not ThingWithComps && !thing.GetType().IsSubclassOf(typeof(ThingWithComps)))
                 return null;
             ThingWithComps TWC = (ThingWithComps)thing;
             if (TWC.AllComps == null)
@@ -96,7 +96,7 @@ namespace CommonSense
         }
     }
 
-    [HarmonyPatch(typeof(ThingOwner<Thing>), "TryAdd", new Type[] { typeof(Thing), typeof(bool) })]
+    [HarmonyPatch(typeof(ThingOwner<Thing>), "TryAdd", [typeof(Thing), typeof(bool)])]
     public static class ThingOwnerThing_TryAdd_CommonSensePatch
     {
         public static void Postfix(ThingOwner<Thing> __instance, bool __result, Thing item)
@@ -106,12 +106,12 @@ namespace CommonSense
 
             if (__instance.Owner is Pawn_InventoryTracker)
             {
-                CompUnloadChecker.GetChecker(__instance[__instance.Count - 1], false, true);
+                CompUnloadChecker.GetChecker(__instance[^1], false, true);
             }
         }
     }
 
-    [HarmonyPatch(typeof(JobGiver_UnloadYourInventory), "TryGiveJob", new Type[] { typeof(Pawn) })]
+    [HarmonyPatch(typeof(JobGiver_UnloadYourInventory), "TryGiveJob", [typeof(Pawn)])]
     public static class JobGiver_UnloadYourInventory_TryGiveJob_CommonSensePatch
     {
         public static bool Prefix(ref Job __result, ref Pawn pawn)
@@ -200,7 +200,7 @@ namespace CommonSense
             yield return Toils_Goto.GotoCell(TargetIndex.B, PathEndMode.Touch).FailOnDestroyedOrNull(TargetIndex.A).FailOn(delegate () { return !StillUnloadable(pawn.CurJob.GetTarget(TargetIndex.A).Thing); });
 
             //preintiating unequip-delay
-            Toil unequip = new Toil
+            Toil unequip = new()
             {
                 initAction = delegate ()
                 {
@@ -214,7 +214,7 @@ namespace CommonSense
                 }
             };
             //if equiped, wait unequipping time
-            Toil wait = new Toil
+            Toil wait = new()
             {
                 initAction = delegate ()
                 {
@@ -309,7 +309,7 @@ namespace CommonSense
         {
             if((ITab_Pawn_Gear_Utility.LCanControl = AccessTools.Property(typeof(ITab_Pawn_Gear), "CanControl")) == null) Log.Message("Couldn't find ITab_Pawn_Gear.CanControl");
             if ((ITab_Pawn_Gear_Utility.LSelPawnForGear = AccessTools.Property(typeof(ITab_Pawn_Gear), "SelPawnForGear")) == null) Log.Message("Couldn't find ITab_Pawn_Gear.SelPawnForGear");
-            if ((ITab_Pawn_Gear_Utility.LInterfaceDrop = AccessTools.Method(typeof(ITab_Pawn_Gear), "InterfaceDrop", new Type[] { typeof(Thing) })) == null) Log.Message("Couldn't find ITab_Pawn_Gear.InterfaceDrop");
+            if ((ITab_Pawn_Gear_Utility.LInterfaceDrop = AccessTools.Method(typeof(ITab_Pawn_Gear), "InterfaceDrop", [typeof(Thing)])) == null) Log.Message("Couldn't find ITab_Pawn_Gear.InterfaceDrop");
             return !Settings.optimal_patching_in_use || Settings.gui_manual_unload;
         }
         internal static bool Prefix(ITab_Pawn_Gear __instance, ref float y, ref float width, Thing thing, bool inventory)

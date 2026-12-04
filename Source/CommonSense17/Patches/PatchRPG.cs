@@ -12,7 +12,7 @@ namespace CommonSense
 
     static class RPGStyleInventory_PopupMenu_CommonSensePatch
     {
-        private static readonly Color hColor = new Color(1f, 0.8f, 0.8f, 1f);
+        private static readonly Color hColor = new(1f, 0.8f, 0.8f, 1f);
 
         internal static void Postfix(object __instance, List<FloatMenuOption> __result, Pawn pawn, Thing thing, bool inventory)
         {
@@ -38,7 +38,7 @@ namespace CommonSense
                             && thing.stackCount * thing.GetStatValue(StatDefOf.Mass, true) > 0
                             && !thing.def.destroyOnDrop)
                         {
-                            ITab_Pawn_Gear_Utility.LInterfaceDrop.Invoke(__instance, new object[] { thing });
+                            ITab_Pawn_Gear_Utility.LInterfaceDrop.Invoke(__instance, [thing]);
                         }
                     }, Utility.texUnloadThingCancel, hColor));
                 }
@@ -61,7 +61,7 @@ namespace CommonSense
             var c = CompUnloadChecker.GetChecker(thing);
             if (c?.ShouldUnload == true)
             {
-                RPGStyleInventory_CommonSensePatch.LDrawSlotIcon.Invoke(__instance, new object[] { slotRect, x, y, Utility.texUnloadThing, (string)"UnloadThing".Translate() });
+                RPGStyleInventory_CommonSensePatch.LDrawSlotIcon.Invoke(__instance, [slotRect, x, y, Utility.texUnloadThing, (string)"UnloadThing".Translate()]);
             }
         }
     }
@@ -117,7 +117,7 @@ namespace CommonSense
                 if (!Settings.optimal_patching_in_use || Settings.gui_manual_unload)
                 {
                     var mi = AccessTools.Method(type, "DrawThingRow", null, null);
-                    HarmonyMethod hm = new HarmonyMethod(typeof(AwesomeInventory_CommonSensePatch), nameof(AwesomeInventory_CommonSensePatch.Prefix), null);
+                    HarmonyMethod hm = new(typeof(AwesomeInventory_CommonSensePatch), nameof(AwesomeInventory_CommonSensePatch.Prefix), null);
                     harmonyInstance.Patch(mi, hm, null);
                 }
             }

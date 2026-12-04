@@ -10,7 +10,7 @@ using UnityEngine;
 
 namespace CommonSense
 {
-    [HarmonyPatch(typeof(JobGiver_GetJoy), "TryGiveJob", new Type[] { typeof(Pawn) })]
+    [HarmonyPatch(typeof(JobGiver_GetJoy), "TryGiveJob", [typeof(Pawn)])]
     static class JobGiver_GetJoy_TryGiveJob_CommonSensePatch
     {
         internal static bool Prepare()
@@ -45,7 +45,7 @@ namespace CommonSense
 
             List<JoyGiverDef> allDefsListForReading = DefDatabase<JoyGiverDef>.AllDefsListForReading;
             JoyToleranceSet tolerances = pawn.needs.joy.tolerances;
-            DefMap<JoyGiverDef, float> joyGiverChances = new DefMap<JoyGiverDef, float>();
+            DefMap<JoyGiverDef, float> joyGiverChances = new();
             for (int i = 0; i < allDefsListForReading.Count; i++)
             {
                 JoyGiverDef joyGiverDef = allDefsListForReading[i];
@@ -70,7 +70,7 @@ namespace CommonSense
             }
             for (int j = 0; j < joyGiverChances.Count; j++)
             {
-                if (!allDefsListForReading.TryRandomElementByWeight((JoyGiverDef d) => joyGiverChances[d], out JoyGiverDef result))
+                if (!allDefsListForReading.TryRandomElementByWeight(d => joyGiverChances[d], out JoyGiverDef result))
                 {
                     break;
                 }

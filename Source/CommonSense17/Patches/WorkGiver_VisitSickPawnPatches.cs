@@ -10,7 +10,7 @@ namespace CommonSense
 {
     public class JoyGiver_TakeDrug_Patient : JoyGiver_Ingest
     {
-        private static readonly List<ThingDef> takeableDrugs = new List<ThingDef>();
+        private static readonly List<ThingDef> takeableDrugs = [];
 
         protected override Thing BestIngestItem(Pawn pawn, Predicate<Thing> extraValidator)
         {

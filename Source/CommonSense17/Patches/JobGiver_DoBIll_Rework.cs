@@ -89,7 +89,7 @@ namespace CommonSense
                     else
                     {
                         int stackCount = thing.stackCount;
-                        int num = Mathf.Min(new int[] { curJob.count, stackCount });
+                        int num = Mathf.Min([curJob.count, stackCount]);
                         num = actor.carryTracker.TryStartCarry(thing, num);
 
                         if (num == 0) actor.jobs.EndCurrentJob(JobCondition.Incompletable);
@@ -99,7 +99,7 @@ namespace CommonSense
                             if (num > 0)
                             {
                                 curJob.GetTargetQueue(ind).Insert(0, thing);
-                                if (curJob.countQueue == null) curJob.countQueue = new List<int>();
+                                curJob.countQueue ??= [];
                                 curJob.countQueue.Insert(0, num);
                             }
                         }
@@ -172,7 +172,7 @@ namespace CommonSense
                         if (!InventorySpawned)
                         {
                             CompUnloadChecker CUC = thing.TryGetComp<CompUnloadChecker>();
-                            if (CUC != null) CUC.ShouldUnload = true;
+                            CUC?.ShouldUnload = true;
                         }
                     }
                 }
@@ -248,7 +248,7 @@ namespace CommonSense
                 Job curJob = actor.jobs.curJob;
                 Thing thing = curJob.GetTarget(carryItemInd).Thing;
                 IntVec3 c = IntVec3.Invalid;
-                foreach (IntVec3 intVec in (IEnumerable<IntVec3>)LIngredientPlaceCellsInOrder.Invoke(null, new object[] { curJob.GetTarget(facilityInd).Thing }))
+                foreach (IntVec3 intVec in (IEnumerable<IntVec3>)LIngredientPlaceCellsInOrder.Invoke(null, [curJob.GetTarget(facilityInd).Thing]))
                 {
                     if (GenSpawn.CanSpawnAt(thing.def, intVec, actor.Map, null, true))
                     {
@@ -344,7 +344,7 @@ namespace CommonSense
                 Toil PickupToInventory = JobDriver_DoBill_MakeNewToils_CommonSensePatch.PickupToInventory(__instance, TargetIndex.B);
                 yield return CheckList();
                 yield return extract;
-                yield return (Toil)LJumpIfTargetInsideBillGiver.Invoke(__instance, new object[] { keepTakingToInventory, TargetIndex.B, TargetIndex.A });
+                yield return (Toil)LJumpIfTargetInsideBillGiver.Invoke(__instance, [keepTakingToInventory, TargetIndex.B, TargetIndex.A]);
                 yield return Toils_Jump.JumpIf(PickupToInventory, () => __instance.job.targetB.Thing.ParentHolder == __instance.pawn.inventory);
                 yield return getToHaulTarget;
                 yield return PickupToInventory;

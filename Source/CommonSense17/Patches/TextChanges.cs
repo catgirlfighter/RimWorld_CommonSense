@@ -23,21 +23,13 @@ namespace CommonSense
                 List<ThingDef> allowAllWhoCanMake = Traverse.Create(__instance).Field("allowAllWhoCanMake").GetValue<List<ThingDef>>();
                 if (allowAllWhoCanMake == null)
                 {
-                    allowAllWhoCanMake = new List<ThingDef>();
+                    allowAllWhoCanMake = [];
                     Traverse.Create(__instance).Field("allowAllWhoCanMake").SetValue(allowAllWhoCanMake);
                     allowAllWhoCanMake.Add(thing);
                 }
                 return true;
             }
         }
-
-        //private static string ShortCategory(ThingCategoryDef tcDef)
-        //{
-        //    if (tcDef.parent == null)
-        //        return "NoCategory".Translate().CapitalizeFirst();
-        //    else
-        //        return tcDef.label.CapitalizeFirst();
-        //}
 
         private static string GetCategoryPath(ThingCategoryDef tcDef)
         {
@@ -80,7 +72,7 @@ namespace CommonSense
             yield return new StatDrawEntry(StatCategoryDefOf.Basics, "Category".Translate(), GetCategoryPath(d), GetCategList(thing.def.thingCategories), 1000);
         }
 
-        [HarmonyPatch(typeof(StatsReportUtility), "DrawStatsReport", new Type[] { typeof(Rect), typeof(Thing) })]
+        [HarmonyPatch(typeof(StatsReportUtility), "DrawStatsReport", [typeof(Rect), typeof(Thing)])]
         static class StatsReportUtility_DrawStatsReport_CommonSensePatch
         {
             //it just always patches in... supposed to show item category in item info
@@ -155,7 +147,7 @@ namespace CommonSense
                 }
                 else if (!allowAllWhoCanMake.NullOrEmpty())
                 {
-                    HashSet<StuffCategoryDef> l = new HashSet<StuffCategoryDef>();
+                    HashSet<StuffCategoryDef> l = [];
                     foreach (var c in (allowAllWhoCanMake)) 
                         if(c?.stuffCategories != null)
                             GenCollection.AddRange<StuffCategoryDef>(l, c.stuffCategories);

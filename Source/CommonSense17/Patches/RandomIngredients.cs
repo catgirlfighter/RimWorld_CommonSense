@@ -11,7 +11,7 @@ namespace CommonSense
 {
 
     //public static Thing MakeThing(ThingDef def, ThingDef stuff = null)
-    [HarmonyPatch(typeof(ThingMaker), "MakeThing", new Type[] { typeof(ThingDef), typeof(ThingDef) })]
+    [HarmonyPatch(typeof(ThingMaker), "MakeThing", [typeof(ThingDef), typeof(ThingDef)])]
     static class ThingMaker_MakeThing_CommonSensePatch
     {
         internal static bool Prepare()
@@ -19,7 +19,7 @@ namespace CommonSense
             return !Settings.optimal_patching_in_use || Settings.add_meal_ingredients;
         }
 
-        private static readonly Dictionary<ThingDef, RecipeDef> hTable = new Dictionary<ThingDef, RecipeDef>();
+        private static readonly Dictionary<ThingDef, RecipeDef> hTable = [];
 
         internal static void Postfix(Thing __result, ThingDef def)
         {
@@ -67,7 +67,7 @@ namespace CommonSense
                 );
 
                 ThingDef td = null;
-                if (l.Count() > 0)
+                if (l.Any())
                     td = l.RandomElement();
 
                 if (td != null)
@@ -99,11 +99,11 @@ namespace CommonSense
                 nestedTypeResult = nestedType;
             }
 
-            if (nestedTypeResult == null) throw new Exception($"Could not find {targetMethod} Iterator Class");
+            if (nestedTypeResult == null) throw new($"Could not find {targetMethod} Iterator Class");
 
             var result = AccessTools.Method(nestedTypeResult, "MoveNext");
 
-            return result == null ? throw new Exception($"Could not find MoveNext in {nestedTypeResult.FullName}") : (MethodBase)result;
+            return result == null ? throw new($"Could not find MoveNext in {nestedTypeResult.FullName}") : (MethodBase)result;
         }
 
         [HarmonyTranspiler]
@@ -117,7 +117,7 @@ namespace CommonSense
                 if (i.opcode == OpCodes.Stloc_S && i.operand is LocalBuilder builder && builder.LocalType == typeof(CompIngredients))
                 {
                     yield return new CodeInstruction(OpCodes.Ldloc_S, i.operand);
-                    yield return new CodeInstruction(OpCodes.Call, AccessTools.Method(typeof(GenRecipe_MakeRecipeProducts_CommonSensePatch), nameof(ClearIngs), new Type[] { typeof(CompIngredients) }));
+                    yield return new CodeInstruction(OpCodes.Call, AccessTools.Method(typeof(GenRecipe_MakeRecipeProducts_CommonSensePatch), nameof(ClearIngs), [typeof(CompIngredients)]));
                 }
             }
         }
@@ -145,13 +145,13 @@ namespace CommonSense
                 if (i.opcode == OpCodes.Stloc_S && i.operand is LocalBuilder builder && builder.LocalType == typeof(CompIngredients))
                 {
                     yield return new CodeInstruction(OpCodes.Ldloc_S, i.operand);
-                    yield return new CodeInstruction(OpCodes.Call, AccessTools.Method(typeof(GenRecipe_MakeRecipeProducts_CommonSensePatch), nameof(ClearIngs), new Type[] { typeof(CompIngredients) }));
+                    yield return new CodeInstruction(OpCodes.Call, AccessTools.Method(typeof(GenRecipe_MakeRecipeProducts_CommonSensePatch), nameof(ClearIngs), [typeof(CompIngredients)]));
                 }
             }
         }
     }
 
-    [HarmonyPatch(typeof(Thing), "SplitOff", new Type[] { typeof(int) })]
+    [HarmonyPatch(typeof(Thing), "SplitOff", [typeof(int)])]
     static class Thing_SplitOff_CommonSensePatch
     {
         internal static bool Prepare()
@@ -175,7 +175,7 @@ namespace CommonSense
                 if (i.opcode == OpCodes.Stloc_0 && prei.opcode == OpCodes.Call && (MethodInfo)prei.operand == typeof(ThingMaker).GetMethod(nameof(ThingMaker.MakeThing)))
                 {
                     yield return new CodeInstruction(OpCodes.Ldloc_0);
-                    yield return new CodeInstruction(OpCodes.Call, AccessTools.Method(typeof(Thing_SplitOff_CommonSensePatch), nameof(ClearIngs), new Type[] { typeof(Thing) }));
+                    yield return new CodeInstruction(OpCodes.Call, AccessTools.Method(typeof(Thing_SplitOff_CommonSensePatch), nameof(ClearIngs), [typeof(Thing)]));
                 }
                 prei = i;
             }

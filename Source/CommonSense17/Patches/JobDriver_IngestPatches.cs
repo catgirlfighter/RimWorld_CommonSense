@@ -34,7 +34,7 @@ namespace CommonSense
             }
             else
             {
-                yield return (Toil)LReserveFood.Invoke(driver, new object[] { });
+                yield return (Toil)LReserveFood.Invoke(driver, []);
                 Toil gotoToPickup = Toils_Goto.GotoThing(TargetIndex.A, PathEndMode.ClosestTouch).FailOnDespawnedNullOrForbidden(TargetIndex.A);
                 yield return Toils_Jump.JumpIf(gotoToPickup, () => driver.pawn.health.capacities.CapableOf(PawnCapacityDefOf.Manipulation));
                 yield return Toils_Goto.GotoThing(TargetIndex.A, PathEndMode.Touch).FailOnDespawnedNullOrForbidden(TargetIndex.A);
@@ -45,7 +45,7 @@ namespace CommonSense
             }
             if (driver.job.takeExtraIngestibles > 0)
             {
-                foreach (Toil toil in (IEnumerable<Toil>)LTakeExtraIngestibles.Invoke(driver, new object[] { }))
+                foreach (Toil toil in (IEnumerable<Toil>)LTakeExtraIngestibles.Invoke(driver, []))
                 {
                     yield return toil;
                 }

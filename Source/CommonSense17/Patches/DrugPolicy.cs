@@ -10,7 +10,7 @@ using Verse;
 
 namespace CommonSense
 {
-    [HarmonyPatch(typeof(Pawn_DrugPolicyTracker), "AllowedToTakeScheduledNow", new Type[] { typeof(ThingDef) })]
+    [HarmonyPatch(typeof(Pawn_DrugPolicyTracker), "AllowedToTakeScheduledNow", [typeof(ThingDef)])]
     static class Pawn_DrugPolicyTracker_AllowedToTakeScheduledNow_CommonSensePatch
     {
         internal static bool Prepare()

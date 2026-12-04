@@ -25,7 +25,7 @@ namespace CommonSense
             harmony.PatchAll(Assembly.GetExecutingAssembly());
         }
         
-        public void Save()
+        public static void Save()
         {
             LoadedModManager.GetMod<CommonSense>().GetSettings<Settings>().Write();
         }

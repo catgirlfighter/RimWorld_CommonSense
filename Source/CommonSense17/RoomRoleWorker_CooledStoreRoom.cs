@@ -17,7 +17,7 @@ namespace CommonSense
     }
     public class RoomRoleWorker_CooledStoreRoom : RoomRoleWorker_StoreRoom
     {
-        private bool IsFridgeCooler(Building_Cooler cooler, Room room)
+        private static bool IsFridgeCooler(Building_Cooler cooler, Room room)
         {
             IntVec3 vec;
             return cooler?.compTempControl?.targetTemperature < 0f

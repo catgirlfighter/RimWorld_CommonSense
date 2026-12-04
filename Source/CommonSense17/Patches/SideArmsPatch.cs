@@ -28,8 +28,8 @@ namespace CommonSense
 
         public static void ForgetSidearm(Pawn pawn, Thing thing)
         {
-            var instance = LGetMemoryCompForPawn.Invoke(null, new object[] { pawn, false });
-            if (instance != null) LInformOfDroppedSidearm.Invoke(instance, new object[] { thing, true });
+            var instance = LGetMemoryCompForPawn.Invoke(null, [pawn, false]);
+            if (instance != null) LInformOfDroppedSidearm.Invoke(instance, [thing, true]);
         }
     }
 }

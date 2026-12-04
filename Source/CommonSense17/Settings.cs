@@ -12,7 +12,6 @@ namespace CommonSense
         public static bool clean_after_tending = true;
         public static bool calculate_full_path = true;
         public static bool add_meal_ingredients = false;
-        //public static bool add_to_que = true;
         public static bool hauling_over_bills = true;
         public static bool drugs_use_potential_mood = true;
         public static bool adv_cleaning = true;
@@ -20,7 +19,6 @@ namespace CommonSense
         public static bool gui_extended_recipe = true;
         public static bool prefer_spoiling_ingredients = true;
         public static bool prefer_spoiling_meals = true;
-        //public static bool allow_feeding_with_plants = true;
         public static bool gui_manual_unload = true;
         public static bool put_back_to_inv = true;
         public static bool pick_proper_amount = true;
@@ -46,8 +44,8 @@ namespace CommonSense
         public static void DoSettingsWindowContents(Rect inRect)
         {
             int rowCount = 42; //increase that number as new options are added
-            Listing_Standard listing_Standard = new Listing_Standard();
-            Rect viewRect = new Rect(0f, 0f, inRect.width, rowCount * 26f);
+            Listing_Standard listing_Standard = new();
+            Rect viewRect = new(0f, 0f, inRect.width, rowCount * 26f);
             viewRect.xMax *= 0.9f;
 
             listing_Standard.Begin(viewRect);
