@@ -105,7 +105,10 @@ namespace CommonSense.Patches
                     //add to que to move it to the bottom of haul list later, important for thing material
                     curJob.GetTargetQueue(ind).Add(splitThing);
 
-                    if (splitThing != thing && actor.Map.reservationManager.ReservedBy(thing, actor, curJob))
+                    //release original stack, but only if it won't be used again later
+                    if (splitThing != thing 
+                    && !(curJob.GetTargetQueue(ind).Contains(thing))
+                    && actor.Map.reservationManager.ReservedBy(thing, actor, curJob))
                     {
                         actor.Map.reservationManager.Release(thing, actor, curJob);
                     }
