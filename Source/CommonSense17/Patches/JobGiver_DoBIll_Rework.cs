@@ -107,7 +107,7 @@ namespace CommonSense.Patches
 
                     //release original stack, but only if it won't be used again later
                     if (splitThing != thing 
-                    && !(curJob.GetTargetQueue(ind).Contains(thing))
+                    && !curJob.GetTargetQueue(ind).Contains(thing)
                     && actor.Map.reservationManager.ReservedBy(thing, actor, curJob))
                     {
                         actor.Map.reservationManager.Release(thing, actor, curJob);

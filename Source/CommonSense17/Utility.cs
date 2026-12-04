@@ -1,16 +1,20 @@
-﻿using System;
-using System.Linq;
-using System.Collections.Generic;
-using HarmonyLib;
-using RimWorld;
+﻿using RimWorld;
+using System.Reflection;
+using UnityEngine;
 using Verse;
 using Verse.AI;
 using Verse.Sound;
-using UnityEngine;
-using CommonSense.Patches;
 
 namespace CommonSense
 {
+    public static class ITab_Pawn_Gear_Utility
+    {
+        public static PropertyInfo LCanControl = null;
+        public static PropertyInfo LSelPawnForGear = null;
+        public static MethodInfo LInterfaceDrop = null;
+        //
+    }
+
     [DefOf]
     public static class CommonSenseJobDefOf
     {

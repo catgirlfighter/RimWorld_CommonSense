@@ -3,7 +3,7 @@ using Verse;
 using System.Reflection;
 
 
-namespace CommonSense.Patches
+namespace CommonSense
 {
     [StaticConstructorOnStartup]
     public static class Sidearms_Utility

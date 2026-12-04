@@ -5,16 +5,6 @@ using Verse;
 
 namespace CommonSense.Patches
 {
-    public class CompJoyToppedOff : ThingComp
-    {
-        public bool JoyToppedOff = false;
-
-        public override void PostExposeData()
-        {
-            base.PostExposeData();
-            Scribe_Values.Look(ref JoyToppedOff, "CommonSenseJoyToppedOff", defaultValue: false);
-        }
-    }
 
     [HarmonyPatch(typeof(ThinkNode_Priority_GetJoy), "GetPriority")]
     static class ThinkNode_Priority_GetJoy_GetPriority_CommonSensePatch
