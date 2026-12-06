@@ -77,7 +77,7 @@ namespace CommonSense
             if (cleanFilth.Worker == null)
                 return [];
 
-            IEnumerable<Filth> enumerable = null;
+            List<Filth> enumerable = null;
             if (room.IsHuge || room.CellCount > largeRoomSize)
             {
                 enumerable = [];
@@ -86,7 +86,7 @@ namespace CommonSense
                     IntVec3 intVec = target.Cell + GenRadial.RadialPattern[i];
                     if (intVec.InBounds(pawn.Map) && intVec.InAllowedArea(pawn) && (intVec.GetRoom(pawn.Map) == room || intVec.GetDoor(pawn.Map) != null))
                     {
-                        ((List<Filth>)enumerable)
+                        enumerable
                         .AddRange(intVec.GetThingList(pawn.Map).OfType<Filth>()
                             .Where(
                                 f => !f.Destroyed
@@ -94,13 +94,13 @@ namespace CommonSense
                             ).Take(Limit == 0 ? int.MaxValue : Limit)
                         );
                     }
-                    if (Limit > 0 && enumerable.Count() >= Limit)
+                    if (Limit > 0 && enumerable.Count >= Limit)
                         break;
                 }
             }
             else
             {
-                enumerable = room.ContainedAndAdjacentThings.OfType<Filth>().Where(delegate (Filth f)
+                enumerable = [.. room.ContainedAndAdjacentThings.OfType<Filth>().Where(delegate (Filth f)
                 {
                     if (f == null || f.Destroyed || !f.Position.InAllowedArea(pawn) || !((WorkGiver_Scanner)cleanFilth.Worker).HasJobOnThing(pawn, f))
                         return false;
@@ -110,7 +110,7 @@ namespace CommonSense
                         return false;
 
                     return true;
-                }).Take(Limit == 0 ? int.MaxValue : Limit);
+                }).Take(Limit == 0 ? int.MaxValue : Limit)];
             }
             return enumerable;
         }

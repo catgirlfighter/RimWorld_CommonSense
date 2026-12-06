@@ -1,4 +1,7 @@
-﻿1.4.1
+﻿1.4.2
+- fixed filth error when doing stuff in Huge rooms or outdoors;
+
+1.4.1
 - probably fixed a certain reservation bug, assumingly connected to oversized stacks;
 - added a thing to ce;
 - ukrainian by epikSTAR. Appeareantly it's AI assisted translation so *shrug*;
