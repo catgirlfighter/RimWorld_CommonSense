@@ -129,4 +129,33 @@ namespace CommonSense.Patches
             Utility.DrawThingRow(val, ref y, ref width, thing, inventory);
         }
     }
+
+    [StaticConstructorOnStartup]
+    static class CombatExtended_CommonSensePatch
+    {
+        static CombatExtended_CommonSensePatch()
+        {
+            var harmonyInstance = new Harmony("net.avilmask.rimworld.mod.CommonSense.CombatExtended");
+            Type type;
+            if ((type = AccessTools.TypeByName("CombatExtended.ITab_Inventory")) != null)
+            {
+                if (!Settings.optimal_patching_in_use || Settings.gui_manual_unload)
+                {
+                    var mi = AccessTools.Method(type, "DrawThingRowCE", null, null);
+                    HarmonyMethod hm = new(typeof(CombatExtended_CommonSensePatch), nameof(CombatExtended_CommonSensePatch.Prefix), null);
+                    harmonyInstance.Patch(mi, hm, null);
+                }
+            }
+        }
+
+        internal static void Prefix(object __instance, ref float y, ref float width, Thing thing, bool showDropButtonIfPrisoner)
+        {
+            //var val = Traverse.Create(__instance).Field("_gearTab").GetValue();
+            Pawn selPawn = (Pawn)ITab_Pawn_Gear_Utility.LSelPawnForGear.GetValue(__instance);
+            if (selPawn == null || thing == null) return;
+            
+            Utility.DrawThingRow(__instance, ref y, ref width, thing, selPawn.inventory != null && selPawn.inventory.Contains(thing));
+        }
+    }
+    //CombatExtended.ITab_Inventory
 }

@@ -1,5 +1,9 @@
 ﻿1.4.1
-- probably fixed a certain reservation bug, assumingly connected to oversized stacks.
+- probably fixed a certain reservation bug, assumingly connected to oversized stacks;
+- added a thing to ce;
+- ukrainian by epikSTAR. Appeareantly it's AI assisted translation so *shrug*;
+- made so ingredients that are close to spoiling "right now" have a higher priority than ones close to spoiling but not in danger due to refrigiration;
+- fixed a bug because of which pawns wouldn't walk around in space. Appearently it somhow worked on the ground anyway?
 
 other
 - korean by @rhgkswns21. Thank you!

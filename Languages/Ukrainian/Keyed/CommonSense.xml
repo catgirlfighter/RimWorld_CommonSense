@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <fulfill_outdoors_head>Потреба простору</fulfill_outdoors_head>
+  <fulfill_outdoors_label>Персонажі задовольняють потребу простору, відпочиваючи надворі</fulfill_outdoors_label>
+  <fulfill_outdoors_note>УВАГА: не ставте однакові джерела розваг і надворі, і в приміщенні, щоб уникнути вагань.</fulfill_outdoors_note>
+  <clean_head>Принагідні роботи</clean_head>
+  <clean_before_working_label>Персонажі прибирають кімнату перед роботою за верстаком</clean_before_working_label>
+  <clean_before_working_note>УВАГА: ті, хто не вміє прибирати, не почнуть цього робити.</clean_before_working_note>
+  <bill_job_pathing_label>Точно рахувати шлях до споруди для замовлень</bill_job_pathing_label>
+  <bill_job_pathing_note>Допомагає уникнути зайвих гаків, коли спершу треба принести ресурси, але може навантажити процесор</bill_job_pathing_note>
+  <clean_after_tending_label>Персонажі прибирають кімнату після лікування пацієнта</clean_after_tending_label>
+  <clean_after_tending_note>УВАГА: ті, хто не вміє прибирати, не почнуть цього робити.</clean_after_tending_note>
+  <meal_stacking_head>Складання страв</meal_stacking_head>
+  <meal_stacking_label>Персонажі не змішують страви з поганими думками з іншими</meal_stacking_label>
+  <meal_stacking_note>Так огидні страви ніколи не змішаються зі звичайними</meal_stacking_note>
+  <dont_count_odd_label>Вважати дивне м'ясо (напр., комах) звичайним і складати зі звичайними стравами</dont_count_odd_label>
+  <dont_count_odd_note>М'ясо комах не таке вже й погане...</dont_count_odd_note>
+  <gen_ingredients_head>Генерація страв</gen_ingredients_head>
+  <gen_ingredients_label>Додавати випадкові інгредієнти до згенерованих страв</gen_ingredients_label>
+  <gen_ingredients_note>Напр., подарованих оповідачем, проданих торговцем, знятих із трупа. Лише нейтральні для настрою компоненти. З цією опцією гра вже не буде такою, як раніше</gen_ingredients_note>
+  <add_to_que_label>Додавати попереднє завдання в чергу</add_to_que_label>
+  <add_to_que_note>Так персонажі не передумають після принагідної роботи, але якщо завдання вже хтось узяв, можлива плутанина</add_to_que_note>
+  <hauling_over_bills_label>Персонажі несуть інгредієнти замовлення на склад</hauling_over_bills_label>
+  <hauling_over_bills_note>Працюючи над замовленням, персонажі радше віднесуть інгредієнти на склад, ніж візьмуть малу частку для рецепта</hauling_over_bills_note>
+  <fulfill_needs_head>Задоволення потреб</fulfill_needs_head>
+  <drugs_use_potential_mood_label>Враховувати потенційний настрій у політиках препаратів</drugs_use_potential_mood_label>
+  <drugs_use_potential_mood_note>Персонажі не вживатимуть препарати, якщо «потенційний» настрій вище межі, — це запобігає зловживанню.</drugs_use_potential_mood_note>
+  <miscellaneous_head>Різне</miscellaneous_head>
+  <extended_recipe_label>Рецепти показують повний список інгредієнтів</extended_recipe_label>
+  <extended_recipe_note>Замість розмитого «інгредієнти»</extended_recipe_note>
+  <advanced_head>Розширена поведінка</advanced_head>
+  <advanced_inbetween_cleaning_label>Персонажі прибирають між перенесенням інгредієнтів і роботою</advanced_inbetween_cleaning_label>
+  <advanced_inbetween_cleaning_note>Базова поведінка дозволяє прибирати лише перед перенесенням</advanced_inbetween_cleaning_note>
+  <advanced_haul_all_ings_label>Персонажі збирають усі інгредієнти, перш ніж нести їх до верстака</advanced_haul_all_ings_label>
+  <advanced_haul_all_ings_note>Усі потрібні інгредієнти беруться в інвентар, а тоді доставляються до місця роботи</advanced_haul_all_ings_note>
+  <prefer_spoiling_ingredients_label>Персонажі беруть інгредієнти й матеріали, що скоріше зіпсуються.</prefer_spoiling_ingredients_label>
+  <prefer_spoiling_ingredients_note>УВАГА: велика кількість предметів на вибір може спричинити лаги.</prefer_spoiling_ingredients_note>
+  <UnloadThing>Вивантажити</UnloadThing>
+  <UnloadThingCancel>Скасувати вивантаження</UnloadThingCancel>
+  <manual_unload_label>Кнопка в інвентарі колоніста, щоб позначати предмети для віднесення на склад</manual_unload_label>
+  <manual_unload_note>Якщо складу немає, колоніст кине предмет поруч</manual_unload_note>
+  <put_back_to_inv_label>Персонажі кладуть предмети назад в інвентар, коли їх перервали</put_back_to_inv_label>
+  <put_back_to_inv_note>Якщо дію перервано, предмет з інвентаря в руках повернеться на місце</put_back_to_inv_note>
+  <pick_proper_amount_label>Персонажі не братимуть більше солодощів, ніж можуть з'їсти</pick_proper_amount_label>
+  <pick_proper_amount_note>Більше жодного шоколаду на підлозі</pick_proper_amount_note>
+  <Category>Категорія</Category>
+  <fun_police_label>Персонажі задовольняють другорядні потреби під час відпочинку або якщо прокинулися рано</fun_police_label>
+  <fun_police_note>Відпочивати почнуть, лише коли потреба впаде нижче 80%; візьмуть запасну страву в інвентар і задовольнять гігієну (якщо є мод Dubs)</fun_police_note>
+  <numbers_head>Налаштовні числа (0 = без обмежень)</numbers_head>
+  <op_clean_number_label>Ліміт бруду для прибирання перед завданням</op_clean_number_label>
+  <adv_clean_number_label>Ліміт бруду для прибирання перед замовленням</adv_clean_number_label>
+  <doc_clean_number_label>Ліміт бруду для прибирання після лікування</doc_clean_number_label>
+  <skip_snow_clean_label>Персонажі не розчищають сніг, поки сніжить чи дощить</skip_snow_clean_label>
+  <skip_snow_clean_note>Дощ — про всяк випадок, якщо погода підступна</skip_snow_clean_note>
+  <prefer_spoiling_meals_label>Персонажі їдять страви, що скоріше зіпсуються</prefer_spoiling_meals_label>
+  <prefer_spoiling_meals_note>УВАГА: велика кількість предметів на вибір може спричинити лаги.</prefer_spoiling_meals_note>
+  <allow_feeding_with_plants_label>Дозволити й заохочувати годувати тварин сіном.</allow_feeding_with_plants_label>
+  <allow_feeding_with_plants_note> Тварини теж віддаватимуть перевагу нелюдській їжі.</allow_feeding_with_plants_note>
+  <give_sick_joy_drugs_label>Персонажі дають хворим дозволені соціальні препарати чи приємну їжу</give_sick_joy_drugs_label>
+  <give_sick_joy_drugs_note>Навіщо розмови, коли можна дати шоколадку?</give_sick_joy_drugs_note>
+  <social_relax_economy_label>Під час спілкування вживати препарати так, щоб не «марнувати розвагу»</social_relax_economy_label>
+  <social_relax_economy_note>Зазвичай персонажі сидять годину-дві, перш ніж ужити препарат, і марнують ефект</social_relax_economy_note>
+  <advanced_cleaning_ingest_label>Персонажі прибирають перед їжею за столом чи спілкуванням</advanced_cleaning_ingest_label>
+  <advanced_cleaning_ingest_note>Прибирають довкола столу, за який планують сісти</advanced_cleaning_ingest_note>
+  <mood_regen_label>Уві сні настрій персонажа поволі рухається до 50%, якщо можливо</mood_regen_label>
+  <mood_regen_note>Ранок вечора мудріший</mood_regen_note>
+  <safe_wander_label>Блукаючи без діла, персонажі уникають негоди</safe_wander_label>
+  <safe_wander_note>Годі вже вештатися під токсичними опадами, дурники</safe_wander_note>
+  <pathing_head>Пересування</pathing_head>
+  <polite_wander_label>Дружні персонажі не заходять без діла в спальні, камери й тюремні бараки</polite_wander_label>
+  <polite_wander_note>Це ж непристойно чи навіть небезпечно, хіба ні?</polite_wander_note>
+  <ingest_any_drugs_label>Дозволити вживати будь-які препарати з інвентаря</ingest_any_drugs_label>
+  <ingest_any_drugs_note>Якщо їстівне — має бути можна з'їсти, не кидаючи на землю</ingest_any_drugs_note>
+  <DoCleanCompToggleLabel>Прибирати довкола верстака</DoCleanCompToggleLabel>
+  <DoCleanCompToggleDescActive>Персонажі прибиратимуть довкола цього верстака</DoCleanCompToggleDescActive>
+  <DoCleanCompToggleDescInactive>Персонажі НЕ прибиратимуть довкола цього верстака</DoCleanCompToggleDescInactive>
+  <advanced_inbetween_cleaning_gizmo_label>Показувати перемикач, біля яких верстаків прибирати</advanced_inbetween_cleaning_gizmo_label>
+  <advanced_inbetween_cleaning_gizmo_note>Можна буде вимкнути прибирання біля деяких верстаків</advanced_inbetween_cleaning_gizmo_note>
+  <meditation_economy_label>Персонажі медитують лише стільки, скільки треба</meditation_economy_label>
+  <meditation_economy_note>Поза розкладом медитації вони припинять, якщо псіфокус повний і медитація вже не розважає</meditation_economy_note>
+  <advanced_respect_capacity_label>-- персонажі не перевищують місткість інвентаря</advanced_respect_capacity_label>
+  <advanced_respect_capacity_note>Для реалізму чи чого завгодно</advanced_respect_capacity_note>
+  <optimal_patching_label>Оптимальне патчення</optimal_patching_label>
+  <optimal_patching_note>Якщо вимкнено, опції діють одразу, але завжди лишаються в коді й можуть впливати на продуктивність. Якщо ввімкнено, після зміни опцій потрібен перезапуск гри, зате вимкнені опції не навантажують її</optimal_patching_note>
+  <optimal_patching_attention_label>УВАГА: оптимальне патчення діє лише після перезапуску гри!</optimal_patching_attention_label>
+</LanguageData>

@@ -166,33 +166,31 @@ namespace CommonSense.Patches
     [HarmonyPatch(typeof(FoodUtility), "FoodOptimality")]
     static class FoodUtility_FoodOptimality
     {
-        private static FieldInfo LFoodOptimalityEffectFromMoodCurve = null;
-
-        internal static bool Prepare()
-        {
-            LFoodOptimalityEffectFromMoodCurve = AccessTools.Field(typeof(FoodUtility), "FoodOptimalityEffectFromMoodCurve");
-            if (LFoodOptimalityEffectFromMoodCurve == null) Log.Message("couldn't find field FoodUtility.FoodOptimalityEffectFromMoodCurve");
-            return LFoodOptimalityEffectFromMoodCurve != null
-                && (!Settings.optimal_patching_in_use || Settings.prefer_spoiling_meals);
-        }
-
         internal static void Postfix(ref float __result, Pawn eater, Thing foodSource, ThingDef foodDef)
         {
 
             if (!Settings.prefer_spoiling_meals)
                 return;
 
-            const float ahour = 2500f;
-            //const float qday = ahour * 6f;
-            const float aday = ahour * 24f;
+            const float aday = 2500f /*ahour*/ * 24f;
             CompRottable compRottable = foodSource.TryGetComp<CompRottable>();
+
             if (compRottable != null)
             {
-                float t = (compRottable.PropsRot.TicksToRotStart - compRottable.RotProgress) / aday;
-                if (t > 0 && t < 3f)
+                float relativeTicks = compRottable.TicksUntilRotAtCurrentTemp / aday;
+                if (relativeTicks > 0 && relativeTicks < 3f)
                 {
-                    var delta = 6f - t * 2f;
-                    __result += delta * delta;
+                    var delta = 6f - relativeTicks * 2f;
+                    __result += (6f + delta) * delta;
+                }
+                else
+                {
+                    float rawTicks = (compRottable.PropsRot.TicksToRotStart - compRottable.RotProgress) / aday;
+                    if (rawTicks > 0 && rawTicks < 3f)
+                    {
+                        var delta = 6f - rawTicks * 2f;
+                        __result += delta * delta;
+                    }
                 }
             }
         }

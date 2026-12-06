@@ -90,7 +90,7 @@ namespace CommonSense.Patches
             if (!pawn.Position.Roofed(pawn.Map))
                 __result.locomotionUrgency = LocomotionUrgency.Jog;
             else
-                __result.targetC = new IntVec3(UnityEngine.Random.Range(400, 800), 0, 0);
+                __result.targetA = RCellFinder.RandomWanderDestFor(pawn, pawn.Position, 5f, ((Pawn pawn, IntVec3 loc, IntVec3 root) => loc.Roofed(pawn.Map) && loc.GetRoom(pawn.Map)?.IsDoorway != true), Danger.None, false);
         }
     }
 
