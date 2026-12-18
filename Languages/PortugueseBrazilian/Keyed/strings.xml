@@ -1,0 +1,171 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Need of Outdoors -->
+  <fulfill_outdoors_head>Necessidade de ar livre</fulfill_outdoors_head>
+  <!-- EN: Pawns are encouraged to fulfill their need of outdoors by seeking recreation outdoors -->
+  <fulfill_outdoors_label>Os colonos são incentivados a suprir a necessidade de ar livre buscando diversão ao ar livre</fulfill_outdoors_label>
+  <!-- EN: NOTE: Don't place the same joy giving sources both indoors and outdoors, to avoid indecisiveness. -->
+  <fulfill_outdoors_note>OBS.: não coloque as mesmas fontes de diversão dentro e fora de casa, para evitar indecisão.</fulfill_outdoors_note>
+  <!-- EN: Opportunistic jobs -->
+  <clean_head>Tarefas oportunas</clean_head>
+  <!-- EN: Pawns are encouraged to clean the room before operating a station in it -->
+  <clean_before_working_label>Os colonos são incentivados a limpar o cômodo antes de usar uma bancada nele</clean_before_working_label>
+  <!-- EN: NOTE: Don't expect pawns who cannot clean to suddenly begin cleaning. -->
+  <clean_before_working_note>OBS.: não espere que colonos que não podem limpar comecem a limpar de repente.</clean_before_working_note>
+  <!-- EN: Calculate accurate path to the building for bill jobs -->
+  <bill_job_pathing_label>Calcular o caminho exato até a construção nas tarefas de pedidos</bill_job_pathing_label>
+  <!-- EN: It'll help to avoid making unreasonable hooks around when your pawns need to bring resources first, but it may be costly on CPU -->
+  <bill_job_pathing_note>Ajuda a evitar desvios sem sentido quando os colonos precisam buscar recursos primeiro, mas pode pesar no processador</bill_job_pathing_note>
+  <!-- EN: Pawns are encouraged to clean the room after tending to a patient -->
+  <clean_after_tending_label>Os colonos são incentivados a limpar o cômodo depois de tratar um paciente</clean_after_tending_label>
+  <!-- EN: NOTE: Don't expect pawns who cannot clean to suddenly begin cleaning. -->
+  <clean_after_tending_note>OBS.: não espere que colonos que não podem limpar comecem a limpar de repente.</clean_after_tending_note>
+  <!-- EN: Meal stacking -->
+  <meal_stacking_head>Empilhamento de refeições</meal_stacking_head>
+  <!-- EN: Pawns avoid mixing negative thoughts when stacking meals -->
+  <meal_stacking_label>Os colonos evitam misturar pensamentos negativos ao empilhar refeições</meal_stacking_label>
+  <!-- EN: That way pawns will never mix disgusting meals with normal ones -->
+  <meal_stacking_note>Assim os colonos nunca misturam refeições nojentas com refeições normais</meal_stacking_note>
+  <!-- EN: Count odd meat (ex.: insect) as normal, allowing to stack it with normal meals -->
+  <dont_count_odd_label>Considerar carnes estranhas (ex.: de inseto) como normais, permitindo empilhá-las com refeições normais</dont_count_odd_label>
+  <!-- EN: Insect meat isn't so bad... -->
+  <dont_count_odd_note>Carne de inseto nem é tão ruim assim...</dont_count_odd_note>
+  <!-- EN: Meal generation -->
+  <gen_ingredients_head>Geração de refeições</gen_ingredients_head>
+  <!-- EN: Add random ingredients to randomly generated meals -->
+  <gen_ingredients_label>Adicionar ingredientes aleatórios a refeições geradas aleatoriamente</gen_ingredients_label>
+  <!-- EN: Ex.: gifted by story teller, sold by a trader, looted from corpse. Only mood neutral components are used. With this option on, the game will never be the same -->
+  <gen_ingredients_note>Ex.: dadas pelo narrador, vendidas por um comerciante, saqueadas de um cadáver. Só são usados ingredientes que não afetam o humor. Com esta opção ligada, o jogo nunca mais será o mesmo</gen_ingredients_note>
+  <!-- EN: Add former task to queue -->
+  <add_to_que_label>Colocar a tarefa anterior na fila</add_to_que_label>
+  <!-- EN: That way pawns will not change their mind after performing an opportunistic task, but sometimes it can cause confusion if a job was already taken -->
+  <add_to_que_note>Assim os colonos não mudam de ideia depois de fazer uma tarefa oportuna, mas às vezes isso causa confusão se a tarefa já tiver sido pega por outro</add_to_que_note>
+  <!-- EN: Pawns are encouraged to haul ingredients for a bill to a stockpile -->
+  <hauling_over_bills_label>Os colonos são incentivados a levar os ingredientes de um pedido para um estoque</hauling_over_bills_label>
+  <!-- EN: When working on a bill, pawns will prefer hauling ingredients to a stockpile, instead of taking a small fraction, required for a recipe -->
+  <hauling_over_bills_note>Ao trabalhar num pedido, os colonos preferem levar os ingredientes para um estoque em vez de pegar só a pequena parte que a receita exige</hauling_over_bills_note>
+  <!-- EN: Fulfillment of needs -->
+  <fulfill_needs_head>Satisfação de necessidades</fulfill_needs_head>
+  <!-- EN: Pawns are encouraged to take account of potential mood in drug policies -->
+  <drugs_use_potential_mood_label>Os colonos são incentivados a considerar o humor potencial nas políticas de drogas</drugs_use_potential_mood_label>
+  <!-- EN: Pawns will not use drugs if "potential" mood is above a limit, preventing overuse of drugs to achieve a set mood level. -->
+  <drugs_use_potential_mood_note>Os colonos não usam drogas se o humor "potencial" estiver acima de um limite, evitando o abuso de drogas para atingir um nível de humor definido.</drugs_use_potential_mood_note>
+  <!-- EN: Miscellaneous -->
+  <miscellaneous_head>Diversos</miscellaneous_head>
+  <!-- EN: Recipes display complete list of ingredients -->
+  <extended_recipe_label>Receitas mostram a lista completa de ingredientes</extended_recipe_label>
+  <!-- EN: Instead of just vague "ingredients" -->
+  <extended_recipe_note>Em vez de apenas "ingredientes", sem detalhes</extended_recipe_note>
+  <!-- EN: Advanced behaviors -->
+  <advanced_head>Comportamentos avançados</advanced_head>
+  <!-- EN: Pawns will clean rooms in between hauling ingredients and crafting -->
+  <advanced_inbetween_cleaning_label>Os colonos limpam os cômodos entre levar os ingredientes e fabricar</advanced_inbetween_cleaning_label>
+  <!-- EN: Basic behavior would let them clean only before hauling -->
+  <advanced_inbetween_cleaning_note>No comportamento básico eles só limpam antes de levar os ingredientes</advanced_inbetween_cleaning_note>
+  <!-- EN: Pawns are encouraged to pick up all ingredients before hauling them to the crafting place -->
+  <advanced_haul_all_ings_label>Os colonos são incentivados a pegar todos os ingredientes antes de levá-los ao local de fabricação</advanced_haul_all_ings_label>
+  <!-- EN: Pawns will take all necessary ingredients to their hauling inventory before delivering them to the crafting place -->
+  <advanced_haul_all_ings_note>Os colonos colocam todos os ingredientes necessários no inventário de transporte antes de entregá-los no local de fabricação</advanced_haul_all_ings_note>
+  <!-- EN: Pawns are encouraged to use ingredients and materials that are closer to spoiling. -->
+  <prefer_spoiling_ingredients_label>Os colonos são incentivados a usar ingredientes e materiais que estão mais perto de estragar.</prefer_spoiling_ingredients_label>
+  <!-- EN: WARNING: A large amount of items to choose from may cause lag when this option is enabled. -->
+  <prefer_spoiling_ingredients_note>AVISO: muitos itens para escolher podem causar lentidão com esta opção ligada.</prefer_spoiling_ingredients_note>
+  <!-- EN: Unload -->
+  <UnloadThing>Descarregar</UnloadThing>
+  <!-- EN: Cancel unload -->
+  <UnloadThingCancel>Cancelar descarga</UnloadThingCancel>
+  <!-- EN: Enable a button in colonist's inventory to mark items for hauling to stockpile -->
+  <manual_unload_label>Mostrar um botão no inventário do colono para marcar itens a serem levados ao estoque</manual_unload_label>
+  <!-- EN: If there are no stockpiles to haul to, the colonist will drop the item near him -->
+  <manual_unload_note>Se não houver estoque para onde levar, o colono larga o item perto de si</manual_unload_note>
+  <!-- EN: Pawns will put items back in their inventory when interrupted -->
+  <put_back_to_inv_label>Os colonos guardam os itens de volta no inventário quando são interrompidos</put_back_to_inv_label>
+  <!-- EN: When pawns are holding an inventory item in their hands, they'll put them back if action was interrupted -->
+  <put_back_to_inv_note>Quando um colono está segurando um item do inventário, ele o guarda de volta se a ação for interrompida</put_back_to_inv_note>
+  <!-- EN: Pawns will stop taking more sweets than they can eat -->
+  <pick_proper_amount_label>Os colonos param de pegar mais doces do que conseguem comer</pick_proper_amount_label>
+  <!-- EN: No more chocolate lying around -->
+  <pick_proper_amount_note>Chega de chocolate largado por aí</pick_proper_amount_note>
+  <!-- EN: Category -->
+  <Category>Categoria</Category>
+  <!-- EN: Pawns are encouraged to fulfill secondary needs during joy assignment, or if woken early -->
+  <fun_police_label>Os colonos são incentivados a suprir necessidades secundárias durante o horário de recreação ou se acordarem cedo</fun_police_label>
+  <!-- EN: Pawns will try to top off their joy need only after it goes below 80%, they'll prefer to pick up a spare meal to their inventory, and fulfill all their hygiene needs (if dubs mod is present) -->
+  <fun_police_note>Os colonos só tentam completar a necessidade de diversão depois que ela cai abaixo de 80%, preferem pôr uma refeição extra no inventário e suprem todas as necessidades de higiene (se o mod do Dubs estiver presente)</fun_police_note>
+  <!-- EN: Tweakable numbers (0 = Unlimited) -->
+  <numbers_head>Valores ajustáveis (0 = ilimitado)</numbers_head>
+  <!-- EN: Filth limit for pre-task cleaning -->
+  <op_clean_number_label>Limite de sujeira na limpeza antes de tarefas</op_clean_number_label>
+  <!-- EN: Filth limit for pre-bill cleaning -->
+  <adv_clean_number_label>Limite de sujeira na limpeza antes de pedidos</adv_clean_number_label>
+  <!-- EN: Filth limit for post-tending cleaning -->
+  <doc_clean_number_label>Limite de sujeira na limpeza depois de tratamentos</doc_clean_number_label>
+  <!-- EN: Pawns are discouraged from clearing snow (and sand) from areas when it's snowing or raining (or a sandstorm) -->
+  <skip_snow_clean_label>Os colonos são desincentivados a limpar neve (e areia) das áreas enquanto neva ou chove (ou durante uma tempestade de areia)</skip_snow_clean_label>
+  <!-- EN: When raining just in case if it's a tricky weather -->
+  <skip_snow_clean_note>Com chuva também, caso o tempo esteja enganoso</skip_snow_clean_note>
+  <!-- EN: Pawns are encouraged to eat meals that are closer to spoiling -->
+  <prefer_spoiling_meals_label>Os colonos são incentivados a comer refeições que estão mais perto de estragar</prefer_spoiling_meals_label>
+  <!-- EN: WARNING: A large amount of items to choose from may cause lag when this option is enabled. -->
+  <prefer_spoiling_meals_note>AVISO: muitos itens para escolher podem causar lentidão com esta opção ligada.</prefer_spoiling_meals_note>
+  <!-- EN: Allow and encourage pawns to feed animals with hay. -->
+  <allow_feeding_with_plants_label>Permitir e incentivar os colonos a alimentar os animais com feno.</allow_feeding_with_plants_label>
+  <!-- EN:  Animals will also be encouraged to prefer non-human food. -->
+  <allow_feeding_with_plants_note> Os animais também são incentivados a preferir comida não humana.</allow_feeding_with_plants_note>
+  <!-- EN: Pawns are encouraged to give allowed social drugs or joy-giving food to sick pawns -->
+  <give_sick_joy_drugs_label>Os colonos são incentivados a dar drogas sociais permitidas ou comidas que dão diversão aos colonos doentes</give_sick_joy_drugs_label>
+  <!-- EN: Why talk if you can give them a chocolate bar? -->
+  <give_sick_joy_drugs_note>Para que conversar se dá para dar uma barra de chocolate?</give_sick_joy_drugs_note>
+  <!-- EN: Change how pawns use drugs when relaxing socially to prevent them from "wasting joy" -->
+  <social_relax_economy_label>Mudar como os colonos usam drogas ao relaxar socialmente, para não "desperdiçar diversão"</social_relax_economy_label>
+  <!-- EN: Normally pawns sit down for a hour or two before actually consuming the drug, wasting the effect -->
+  <social_relax_economy_note>Normalmente os colonos ficam sentados uma ou duas horas antes de consumir a droga, desperdiçando o efeito</social_relax_economy_note>
+  <!-- EN: Pawns are encouraged to clean before eating at a table or relaxing socially -->
+  <advanced_cleaning_ingest_label>Os colonos são incentivados a limpar antes de comer à mesa ou relaxar socialmente</advanced_cleaning_ingest_label>
+  <!-- EN: Pawns will clean around the table where they're planning to sit -->
+  <advanced_cleaning_ingest_note>Os colonos limpam em volta da mesa onde pretendem sentar</advanced_cleaning_ingest_note>
+  <!-- EN: Pawn's mood slowly moves towards 50% while they're asleep if possible -->
+  <mood_regen_label>O humor do colono se aproxima aos poucos de 50% enquanto ele dorme, se possível</mood_regen_label>
+  <!-- EN: Just let pawns "sleep on it" and they should be fine -->
+  <mood_regen_note>Deixe os colonos "dormirem sobre o assunto" e eles vão ficar bem</mood_regen_note>
+  <!-- EN: Pawns are encouraged to avoid bad weather when wandering aimlessly -->
+  <safe_wander_label>Os colonos são incentivados a evitar o mau tempo quando andam à toa</safe_wander_label>
+  <!-- EN: Just stop walking out into the toxic fallout, you idiots -->
+  <safe_wander_note>Parem de sair andando no meio da chuva tóxica, seus tontos</safe_wander_note>
+  <!-- EN: Pathing -->
+  <pathing_head>Caminhos</pathing_head>
+  <!-- EN: Any friendly pawns are encouraged to avoid wandering into bedrooms, prison cells and prison barracks -->
+  <polite_wander_label>Qualquer colono ou visitante amigável é incentivado a não entrar à toa em quartos, celas e alojamentos de prisioneiros</polite_wander_label>
+  <!-- EN: This is just indecent or even dangerous, isn't it? -->
+  <polite_wander_note>Isso é indecente ou até perigoso, não acha?</polite_wander_note>
+  <!-- EN: Allow to take any drugs from inventory -->
+  <ingest_any_drugs_label>Permitir tomar qualquer droga do inventário</ingest_any_drugs_label>
+  <!-- EN: If it's ingestible, it should be possible to eat it without dropping on the ground -->
+  <ingest_any_drugs_note>Se dá para ingerir, deve ser possível consumir sem largar no chão</ingest_any_drugs_note>
+  <!-- EN: Clean around this bench -->
+  <DoCleanCompToggleLabel>Limpar em volta desta bancada</DoCleanCompToggleLabel>
+  <!-- EN: Pawns will clean around this bench -->
+  <DoCleanCompToggleDescActive>Os colonos vão limpar em volta desta bancada</DoCleanCompToggleDescActive>
+  <!-- EN: Pawns will NOT clean around this bench -->
+  <DoCleanCompToggleDescInactive>Os colonos NÃO vão limpar em volta desta bancada</DoCleanCompToggleDescInactive>
+  <!-- EN: Show a toggle to be able switch which benches need cleaning -->
+  <advanced_inbetween_cleaning_gizmo_label>Mostrar um botão para escolher quais bancadas precisam de limpeza</advanced_inbetween_cleaning_gizmo_label>
+  <!-- EN: It will be possible to disable cleaning around some benches -->
+  <advanced_inbetween_cleaning_gizmo_note>Será possível desligar a limpeza em volta de algumas bancadas</advanced_inbetween_cleaning_gizmo_note>
+  <!-- EN: Pawns will meditate only as much as they need -->
+  <meditation_economy_label>Os colonos meditam só o quanto precisam</meditation_economy_label>
+  <!-- EN: Unless under meditation assignment, pawns will stop meditating if their psyfocus is full and they don't see meditation as a good source of joy (i. e. full or bored of it) -->
+  <meditation_economy_note>Fora do horário de meditação, os colonos param de meditar se a concentração psíquica estiver cheio e a meditação não for uma boa fonte de diversão para eles (ou seja, já estão satisfeitos ou entediados dela)</meditation_economy_note>
+  <!-- EN: - - pawns will not exceed inventory capacity -->
+  <advanced_respect_capacity_label>-- os colonos não excedem a capacidade do inventário</advanced_respect_capacity_label>
+  <!-- EN: For immersion reasons or whatever -->
+  <advanced_respect_capacity_note>Por imersão ou qualquer outro motivo</advanced_respect_capacity_note>
+  <!-- EN: Optimal Patching -->
+  <optimal_patching_label>Modificação otimizada</optimal_patching_label>
+  <!-- EN: When this option is off, all options activate immediately after toggling them, at the cost of always being in the code, possibly affecting performance even if they're toggled off. When option is on, options will require you to restart the game when changed, but patches needed for these options won't happen, removing extra performance impact when game launches with these options toggled off -->
+  <optimal_patching_note>Com esta opção desligada, todas as opções passam a valer assim que são alteradas, mas ficam sempre no código e podem afetar o desempenho mesmo quando desligadas. Com ela ligada, é preciso reiniciar o jogo ao mudar as opções, mas as modificações das opções desligadas não são aplicadas, eliminando o impacto extra no desempenho quando o jogo inicia com elas desligadas</optimal_patching_note>
+  <!-- EN: ATTENTION: Optimal patching doesn't properly apply without restarting the game! -->
+  <optimal_patching_attention_label>ATENÇÃO: a modificação otimizada só é aplicada direito depois de reiniciar o jogo!</optimal_patching_attention_label>
+
+</LanguageData>
