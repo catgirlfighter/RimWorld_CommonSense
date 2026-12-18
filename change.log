@@ -1,4 +1,8 @@
-﻿1.4.2
+﻿1.4.3
+- fixed a bug causing "double eating" (or maybe double use of a building);
+- Portuguese (Brazilian) by Kaio-Comk. Apparently also ai assisted;
+
+1.4.2
 - fixed filth error when doing stuff in Huge rooms or outdoors;
 
 1.4.1

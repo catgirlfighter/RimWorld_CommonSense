@@ -24,7 +24,7 @@ namespace CommonSense
 
             Job job = new(JobDefOf.Clean);
 
-            if (l.Any())
+            if (!l.Any())
                 return null;
 
             Utility.AddFilthToQueue(job, TargetIndex.A, l, pawn);
@@ -131,7 +131,6 @@ namespace CommonSense
                         if (!pawn.health.capacities.CapableOf(cap))
                             return null;
 
-                    //Job job = null;
                     foreach (var target in (billJob.targetQueueB))
                         if (target.Thing != null && target.Thing.def.stackLimit > 1 && target.Thing.Map != null && (outdoors || target.Thing.GetRoom() != room))
                         {
@@ -158,7 +157,8 @@ namespace CommonSense
             {
                 return !Settings.optimal_patching_in_use || Settings.fun_police || Settings.clean_before_work || Settings.hauling_over_bills;
             }
-            internal static bool Prefix(ref Pawn_JobTracker_Crutch __instance, Job newJob, bool fromQueue)
+            internal static bool Prefix(ref Pawn_JobTracker_Crutch __instance, Job newJob, JobCondition lastJobEndCondition, ThinkNode jobGiver, bool resumeCurJobAfterwards, bool cancelBusyStances,
+                ThinkTreeDef thinkTree, JobTag? tag, bool fromQueue, bool canReturnCurJobToPool, bool? keepCarryingThingOverride, bool continueSleeping, bool addToJobsThisTick, bool preToilReservationsCanFail)
             {
                 try
                 {
@@ -189,7 +189,7 @@ namespace CommonSense
                             job = Hauling_Opportunity(newJob, __instance._pawn);
                         }
                     }
-                    else if (!fromQueue && !newJob.playerForced && newJob.targetA != null/* && newJob.targetA.Cell != null*/)
+                    else if (!fromQueue && !newJob.playerForced && newJob.targetA != null)
                     {
                         IntVec3 cell = newJob.targetA.Cell;
 
@@ -212,7 +212,6 @@ namespace CommonSense
 
                     if (job != null)
                     {
-                        //if (Settings.add_to_que)
                         __instance.jobQueue.EnqueueFirst(newJob);
                         __instance.jobQueue.EnqueueFirst(job);
                         return false;
